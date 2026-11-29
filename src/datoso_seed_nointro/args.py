@@ -1,33 +1,18 @@
 """Argument parser for No-Intro seed."""
-from argparse import ArgumentParser, Namespace
-
+from datoso.commands.options import SeedOption
 from datoso.configuration import config
+
 from datoso_seed_nointro.common import categories
 
+OPTIONS = [
+    SeedOption('--headless/--visible', '-hl/-vi', kind=bool, config='headless',
+               help='Run with browser headless (default) or visible'),
+    SeedOption('-i', '--include', kind=list, choices=categories.keys(), config='include_categories',
+               help='Include categories not configured'),
+    SeedOption('-e', '--exclude', kind=list, choices=categories.keys(), config='exclude_categories',
+               help='Exclude categories'),
+]
 
-def seed_args(parser: ArgumentParser) -> ArgumentParser:
-    """Add seed arguments to the parser."""
-    headless = parser.add_mutually_exclusive_group()
-    headless.add_argument('-vi', '--visible', action='store_const', help='Run with browser visible',
-                          dest='headless', const=False)
-    headless.add_argument('-hl', '--headless', action='store_const', help='Run with browser headless (default)',
-                          dest='headless', const=True)
-    parser.add_argument('-i', '--include', nargs='+',
-                        choices=categories.keys(), help='Include categories not configured')
-    parser.add_argument('-e', '--exclude', nargs='+',
-                        choices=categories.keys(), help='Exclude categories')
-
-    parser.set_defaults(headless=None)
-    return parser
-
-def post_parser(args: Namespace) -> None:
-    """Post parser actions."""
-    if getattr(args, 'headless', None) is not None:
-        config.set('NOINTRO', 'headless', str(args.headless))
-    if getattr(args, 'include', None) is not None:
-        config.set('NOINTRO', 'include_categories', ','.join(args.include))
-    if getattr(args, 'exclude', None) is not None:
-        config.set('NOINTRO', 'exclude_categories', ','.join(args.exclude))
 
 def init_config() -> None:
     """Initialize the configuration."""

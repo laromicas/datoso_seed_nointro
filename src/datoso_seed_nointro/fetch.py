@@ -1,4 +1,6 @@
 """Fetch and download DAT files."""
+import contextlib
+import logging
 import random
 import re
 import shutil
@@ -8,11 +10,13 @@ from collections.abc import Callable
 from pathlib import Path
 from typing import Self
 
-from datoso.configuration import config, logger
+from datoso.configuration import config
 from datoso.configuration.folder_helper import Folders
+from datoso.errors import SeedFetchError
 from datoso.helpers.file_utils import move_path
 from rich.progress import BarColumn, MofNCompleteColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 from selenium import webdriver
+from selenium.common.exceptions import WebDriverException
 from selenium.webdriver import FirefoxOptions
 from selenium.webdriver.common.by import By
 from selenium.webdriver.firefox.service import Service
@@ -20,6 +24,8 @@ from selenium.webdriver.remote.webelement import WebElement
 
 from datoso_seed_nointro import __prefix__
 from datoso_seed_nointro.common import get_categories
+
+logger = logging.getLogger(__name__)
 
 FIXED_STEPS = 7  # open site, terms, download page, categories, request, download, wait (+ extract and categories)
 
@@ -77,7 +83,7 @@ def execute_with_retry(method: Callable, max_attempts: int) -> None:
         try:
             return method()
         except Exception as exc:  # noqa: BLE001
-            print(exc)
+            logger.warning('Retrying after: %s', exc)
             time.sleep(1)
     if exc is not None:
         raise exc
@@ -124,7 +130,7 @@ def accept_terms(driver: webdriver.Firefox, steps: FetchSteps | None = None) -> 
         if steps:
             steps.label('Accepting Terms and Conditions')
         else:
-            print('Accepting Terms and Conditions')
+            logger.info('Accepting Terms and Conditions')
         click_once(pick_visible(found, lambda element: hidden_reason(driver, element), 'I accept'))
         sleep_time()
 
@@ -182,7 +188,7 @@ def pick_download_button(
         why = reason(button)
         (hidden if why else usable).append((button, why))
     if hidden:
-        print(f'Ignoring {len(hidden)} hidden download-like button(s): {[why for _, why in hidden]}')
+        logger.debug('Ignoring %i hidden download-like button(s): %s', len(hidden), [why for _, why in hidden])
     if len(usable) == 1:
         return usable[0][0]
     if len(usable) > 1:
@@ -207,7 +213,7 @@ def pick_visible(elements: list[WebElement], reason: Callable[[WebElement], str]
     hidden = [why for why in reasons if why]
     visible = [element for element, why in zip(elements, reasons, strict=True) if not why]
     if hidden:
-        print(f'Ignoring {len(hidden)} hidden {what}: {hidden}')
+        logger.debug('Ignoring %i hidden %s: %s', len(hidden), what, hidden)
     if len(visible) != 1:
         msg = f'Expected one visible {what}, found {len(visible)}'
         raise LookupError(msg)
@@ -248,8 +254,8 @@ def get_geckodriver_path() -> str:
         return None
     return geckodriver_path
 
-def download_daily(folder_helper: Folders, steps: FetchSteps) -> None:  # noqa: PLR0915
-    """Download the Datomatic Love Pack."""
+def start_browser(folder_helper: Folders) -> webdriver.Firefox:
+    """Start Firefox through geckodriver, downloading into the seed's download folder."""
     # ruff: noqa: FBT003
     options = FirefoxOptions()
     # change user agent
@@ -268,79 +274,93 @@ def download_daily(folder_helper: Folders, steps: FetchSteps) -> None:  # noqa: 
     # Use Linux geckodriver
     geckodriver_path = get_geckodriver_path()
     service = Service(executable_path=geckodriver_path) if geckodriver_path is not None else None
-    driver = webdriver.Firefox(service=service, options=options)
-    # print([x for x in get_categories()])
-    # exit()
+    try:
+        driver = webdriver.Firefox(service=service, options=options)
+    except WebDriverException as exc:
+        msg = (f'Could not start Firefox: {exc.msg}. Install Firefox and geckodriver '
+               '(or set NOINTRO.geckodriver_path)')
+        raise SeedFetchError(msg) from exc
     driver.implicitly_wait(10)
+    return driver
+
+
+def download_daily(folder_helper: Folders, steps: FetchSteps) -> None:
+    """Download the Datomatic Love Pack; the browser is always closed, and failures raise SeedFetchError."""
+    driver = start_browser(folder_helper)
+    try:
+        request_daily(driver, folder_helper, steps)
+    except LookupError as exc:
+        msg = f'Datomatic page is not as expected (it may have changed): {exc}'
+        raise SeedFetchError(msg) from exc
+    except WebDriverException as exc:
+        msg = f'Browser error on Datomatic: {exc.msg}'
+        raise SeedFetchError(msg) from exc
+    finally:
+        with contextlib.suppress(WebDriverException):  # a dead browser must not hide the real error
+            driver.quit()
+
+
+def request_daily(driver: webdriver.Firefox, folder_helper: Folders, steps: FetchSteps) -> None:
+    """Walk Datomatic's pages to request and download the daily pack."""
     steps.step('Opening Datomatic')
     driver.get('https://www.google.com')
-
     driver.get('https://datomatic.no-intro.org')
-
     sleep_time()
 
-    try:
-        steps.step('Checking Terms and Conditions')
-        accept_terms(driver, steps)
-        if downloads_disabled(driver):
-            steps.label('Downloads suspended')
-            steps.progress.stop()
-            print('Downloads suspended')
-            logger.error(driver.page_source)
-            driver.close()
-            return
+    steps.step('Checking Terms and Conditions')
+    accept_terms(driver, steps)
+    if downloads_disabled(driver):
+        steps.label('Downloads suspended')
+        logger.debug(driver.page_source)
+        msg = 'Datomatic downloads are suspended or throttled; try again later'
+        raise SeedFetchError(msg)
 
-        delete_temp_files_if_exists(folder_helper)
+    delete_temp_files_if_exists(folder_helper)
 
-        steps.step('Getting to file download page')
+    steps.step('Getting to file download page')
 
-        click_once(find_visible(driver, By.XPATH, "//a[contains(text(), 'Download')]", 'Download link'))
+    click_once(find_visible(driver, By.XPATH, "//a[contains(text(), 'Download')]", 'Download link'))
 
-        sleep_time()
-        click_once(find_visible(driver, By.XPATH, "//a[contains(text(), 'Daily')]", 'Daily link'))
+    sleep_time()
+    click_once(find_visible(driver, By.XPATH, "//a[contains(text(), 'Daily')]", 'Daily link'))
 
-        steps.step('Including categories')
-        sleep_time()
+    steps.step('Including categories')
+    sleep_time()
 
-        for category, metadata in get_categories():
-            steps.step(f'Including {category}')
-            selector = f"input[name='{metadata['link']}']"
-            checkbox = find_visible(driver, By.CSS_SELECTOR, selector, f'{category} checkbox')
-            if not checkbox.is_selected():
-                click_once(checkbox)
-                sleep_time()
+    for category, metadata in get_categories():
+        steps.step(f'Including {category}')
+        selector = f"input[name='{metadata['link']}']"
+        checkbox = find_visible(driver, By.CSS_SELECTOR, selector, f'{category} checkbox')
+        if not checkbox.is_selected():
+            click_once(checkbox)
+            sleep_time()
 
-        driver.execute_script('window.scrollTo(0, document.body.scrollHeight);')
-        # now the name is daily_dl_2026-05-30 (with the date of the day)
-            # <input type="submit" name="daily_dl_2026-05-30" value="Request">
-        steps.step('Requesting the pack')
-        request = "form input[type='submit'][value^='Request']"
-        click_once(find_visible(driver, By.CSS_SELECTOR, request, 'Request button'))
-        sleep_time()
+    driver.execute_script('window.scrollTo(0, document.body.scrollHeight);')
+    # now the name is daily_dl_2026-05-30 (with the date of the day)
+    # <input type="submit" name="daily_dl_2026-05-30" value="Request">
+    steps.step('Requesting the pack')
+    request = "form input[type='submit'][value^='Request']"
+    click_once(find_visible(driver, By.CSS_SELECTOR, request, 'Request button'))
+    sleep_time()
 
-        steps.step('Downloading')
-        sleep_time()
-        download_button = find_download_button(driver)
-        click_once(download_button)
+    steps.step('Downloading')
+    sleep_time()
+    download_button = find_download_button(driver)
+    click_once(download_button)
 
-        steps.step('Waiting for download to finish')
-        while not is_download_finished(folder_helper):
-            size = downloaded_size(folder_helper)
-            steps.label(f'Waiting for download to finish ({size})' if size else 'Waiting for download to finish')
-            time.sleep(2)
-
-    except Exception as exc:  # noqa: BLE001
-        print(exc)
-
-    driver.close()
+    steps.step('Waiting for download to finish')
+    while not is_download_finished(folder_helper):
+        size = downloaded_size(folder_helper)
+        steps.label(f'Waiting for download to finish ({size})' if size else 'Waiting for download to finish')
+        time.sleep(2)
 
 
 def get_downloaded_file(folder_helper: Folders) -> str:
     """Get the downloaded file."""
     downloaded_files = sorted(Path(folder_helper.download).glob('*.zip'))
     if len(downloaded_files) == 0:
-        msg = 'No downloaded files found'
-        raise Exception(msg) # noqa: TRY002
+        msg = f'No downloaded zip found in {folder_helper.download}'
+        raise SeedFetchError(msg)
     return downloaded_files[-1]
 
 
@@ -354,12 +374,7 @@ def download_dats(folder_helper: Folders) -> None:
     """Download DAT files, with one progress bar over all the steps."""
     with FetchSteps(total_steps()) as steps:
         download_daily(folder_helper, steps)
-        try:
-            downloaded_file = get_downloaded_file(folder_helper)
-        except Exception:  # noqa: BLE001
-            steps.progress.stop()
-            logger.exception('Error downloading dats')
-            return
+        downloaded_file = get_downloaded_file(folder_helper)
         steps.step('Extracting dats')
         extract_dats(downloaded_file, folder_helper)
         move_path(downloaded_file, folder_helper.backup)

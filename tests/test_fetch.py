@@ -4,6 +4,8 @@ from types import SimpleNamespace
 
 import pytest
 from datoso.configuration import config
+from datoso.errors import SeedFetchError
+from selenium.common.exceptions import TimeoutException, WebDriverException
 
 from datoso_seed_nointro import fetch
 from datoso_seed_nointro.fetch import FetchSteps, button_label, downloaded_size, pick_download_button, pick_visible
@@ -107,3 +109,80 @@ def test_downloaded_size(tmp_path):
     assert downloaded_size(folders) == ''
     (tmp_path / 'pack.zip.part').write_bytes(b'0' * 2_500_000)
     assert downloaded_size(folders) == '2.5 MB'
+
+
+class FakeDriver:
+    """Just enough of a Selenium driver for the fetch's error paths."""
+
+    def __init__(self, page_source: str = '') -> None:
+        self.page_source = page_source
+        self.quit_called = False
+
+    def get(self, url: str) -> None:
+        pass
+
+    def find_elements(self, by: str, selector: str) -> list:
+        return []
+
+    def quit(self) -> None:
+        self.quit_called = True
+
+
+@pytest.fixture
+def no_wait(monkeypatch):
+    monkeypatch.setattr(fetch, 'sleep_time', lambda: None)
+
+
+def run_daily(monkeypatch, tmp_path, driver, request_daily=None):
+    monkeypatch.setattr(fetch, 'start_browser', lambda folder_helper: driver)
+    if request_daily is not None:
+        monkeypatch.setattr(fetch, 'request_daily', request_daily)
+    with FetchSteps(3) as steps:
+        fetch.download_daily(SimpleNamespace(download=tmp_path), steps)
+
+
+def test_page_changes_are_fetch_errors_and_close_the_browser(monkeypatch, tmp_path):
+    def missing_button(*args):
+        raise LookupError('Download button not found')
+    driver = FakeDriver()
+    with pytest.raises(SeedFetchError, match='not as expected.*Download button not found'):
+        run_daily(monkeypatch, tmp_path, driver, missing_button)
+    assert driver.quit_called
+
+
+def test_browser_errors_are_fetch_errors(monkeypatch, tmp_path):
+    def timeout(*args):
+        raise TimeoutException('page load timed out')
+    driver = FakeDriver()
+    with pytest.raises(SeedFetchError, match='Browser error on Datomatic: page load timed out'):
+        run_daily(monkeypatch, tmp_path, driver, timeout)
+    assert driver.quit_called
+
+
+def test_suspended_downloads_are_a_fetch_error(monkeypatch, tmp_path, no_wait):
+    driver = FakeDriver('<p>Downloads are temporary suspended</p>')
+    with pytest.raises(SeedFetchError, match='suspended or throttled'):
+        run_daily(monkeypatch, tmp_path, driver)
+    assert driver.quit_called
+
+
+def test_unexpected_errors_still_reach_core(monkeypatch, tmp_path):
+    def bug(*args):
+        raise ZeroDivisionError
+    driver = FakeDriver()
+    with pytest.raises(ZeroDivisionError):
+        run_daily(monkeypatch, tmp_path, driver, bug)
+    assert driver.quit_called
+
+
+def test_firefox_that_cannot_start_is_a_fetch_error(monkeypatch, tmp_path):
+    def no_firefox(**kwargs):
+        raise WebDriverException('Unable to obtain driver for firefox')
+    monkeypatch.setattr(fetch.webdriver, 'Firefox', no_firefox)
+    with pytest.raises(SeedFetchError, match='Could not start Firefox: Unable to obtain driver.*geckodriver'):
+        fetch.start_browser(SimpleNamespace(download=tmp_path))
+
+
+def test_no_zip_after_the_download_is_a_fetch_error(tmp_path):
+    with pytest.raises(SeedFetchError, match='No downloaded zip found'):
+        fetch.get_downloaded_file(SimpleNamespace(download=tmp_path))
