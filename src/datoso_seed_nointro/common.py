@@ -32,10 +32,6 @@ categories = {
         'folder': 'Redump Custom',
         'link': 'set_redump_custom',
     },
-    'redump_bios': {
-        'folder': 'Redump BIOS',
-        'link': 'set_redump_bios',
-    },
     'aftermarket': {
         'folder': 'No-Intro/Aftermarket',
         'link': 'include_aftermarket',
