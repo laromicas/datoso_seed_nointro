@@ -1,5 +1,6 @@
 """Tests for picking Datomatic's Download button."""
 
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
@@ -186,3 +187,93 @@ def test_firefox_that_cannot_start_is_a_fetch_error(monkeypatch, tmp_path):
 def test_no_zip_after_the_download_is_a_fetch_error(tmp_path):
     with pytest.raises(SeedFetchError, match='No downloaded zip found'):
         fetch.get_downloaded_file(SimpleNamespace(download=tmp_path))
+
+
+class PageDriver(FakeDriver):
+    """Fake driver that can save the page."""
+
+    def save_screenshot(self, path: str) -> bool:
+        Path(path).write_bytes(b'png')
+        return True
+
+
+def page_steps(monkeypatch, tmp_path, answers, *, debug=True):
+    """PageSteps whose prompt returns ``answers`` in order; records what it was shown."""
+    monkeypatch.setitem(config['COMMAND'], 'Quiet', 'true')
+    monkeypatch.setattr(fetch, 'debug_mode', lambda: debug)
+    shown = []
+    steps = FetchSteps(1)
+    answers = iter(answers)
+    steps.ask = lambda error, notes: shown.append((error, notes)) or next(answers)
+    return fetch.PageSteps(PageDriver('<html/>'), SimpleNamespace(download=tmp_path), steps), shown
+
+
+def failing(times):
+    """Action failing ``times`` times with a LookupError, then returning 'ok'."""
+    calls = []
+
+    def action():
+        calls.append(1)
+        if len(calls) <= times:
+            raise LookupError('Expected one visible redump_bios checkbox, found 0')
+        return 'ok'
+    return action, calls
+
+
+def test_without_debug_errors_propagate(monkeypatch, tmp_path):
+    page, shown = page_steps(monkeypatch, tmp_path, [], debug=False)
+    action, _ = failing(1)
+    with pytest.raises(LookupError):
+        page.run(action)
+    assert shown == []
+
+
+def test_debug_retry_runs_the_step_again(monkeypatch, tmp_path):
+    page, shown = page_steps(monkeypatch, tmp_path, ['r'])
+    action, calls = failing(1)
+    assert page.run(action) == 'ok'
+    assert len(calls) == 2
+    error, notes = shown[0]
+    assert 'redump_bios' in error
+    assert any('datomatic-error.png' in note for note in notes)
+    assert (tmp_path / 'datomatic-error.html').read_text() == '<html/>'
+
+
+def test_debug_continue_skips_the_step(monkeypatch, tmp_path):
+    page, _ = page_steps(monkeypatch, tmp_path, ['c'])
+    action, calls = failing(5)
+    assert page.run(action) is None
+    assert len(calls) == 1
+
+
+def test_debug_stop_raises_the_error(monkeypatch, tmp_path):
+    page, _ = page_steps(monkeypatch, tmp_path, ['s'])
+    action, _ = failing(5)
+    with pytest.raises(LookupError, match='redump_bios'):
+        page.run(action)
+
+
+def test_headless_hint(monkeypatch, tmp_path):
+    page, _ = page_steps(monkeypatch, tmp_path, [])
+    monkeypatch.setitem(config['NOINTRO'], 'headless', 'true')
+    assert any('--visible' in note for note in page.notes())
+    monkeypatch.setitem(config['NOINTRO'], 'headless', 'false')
+    assert not any('--visible' in note for note in page.notes())
+
+
+def test_debug_mode_needs_the_flag_and_a_terminal(monkeypatch):
+    monkeypatch.setitem(config['COMMAND'], 'Debug', 'true')
+    monkeypatch.setattr(fetch.sys.stdin, 'isatty', lambda: True)
+    assert fetch.debug_mode()
+    monkeypatch.setattr(fetch.sys.stdin, 'isatty', lambda: False)
+    assert not fetch.debug_mode()
+    monkeypatch.setitem(config['COMMAND'], 'Debug', 'false')
+    monkeypatch.setattr(fetch.sys.stdin, 'isatty', lambda: True)
+    assert not fetch.debug_mode()
+
+
+def test_ask_pauses_the_bar_and_reads_the_answer(monkeypatch):
+    monkeypatch.setitem(config['COMMAND'], 'Quiet', 'true')
+    monkeypatch.setattr(fetch.Prompt, 'get_input', staticmethod(lambda console, prompt, password, stream=None: 'r'))
+    with FetchSteps(1) as steps:
+        assert steps.ask('boom [x]', ['note']) == 'r'

@@ -4,6 +4,7 @@ import logging
 import random
 import re
 import shutil
+import sys
 import time
 import zipfile
 from collections.abc import Callable
@@ -14,7 +15,9 @@ from datoso.configuration import config
 from datoso.configuration.folder_helper import Folders
 from datoso.errors import SeedFetchError
 from datoso.helpers.file_utils import move_path
+from rich.markup import escape
 from rich.progress import BarColumn, MofNCompleteColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
+from rich.prompt import Prompt
 from selenium import webdriver
 from selenium.common.exceptions import WebDriverException
 from selenium.webdriver import FirefoxOptions
@@ -62,6 +65,64 @@ class FetchSteps:
         """Finish the last step."""
         task = self.progress.tasks[0]
         self.progress.update(self.task, completed=task.total, description=description)
+
+    def ask(self, error: str, notes: list[str]) -> str:
+        """Pause the bar, show the error and ask what to do: 'c' (continue), 'r' (retry) or 's' (stop)."""
+        self.progress.stop()
+        try:
+            console = self.progress.console
+            console.print(f'[red]{escape(error)}[/red]', highlight=False)
+            for note in notes:
+                console.print(escape(note), highlight=False)
+            return Prompt.ask(
+                'c = continue (skip this step), r = retry it, s = stop the fetch',
+                choices=['c', 'r', 's'], default='s', console=console,
+            )
+        finally:
+            self.progress.start()
+
+
+def debug_mode() -> bool:
+    """Whether --debug was given and there is a terminal to ask on."""
+    return config.getboolean('COMMAND', 'Debug', fallback=False) and sys.stdin.isatty()
+
+
+class PageSteps:
+    """Runs the page actions; with --debug a failed one pauses and asks to continue, retry or stop."""
+
+    def __init__(self, driver: webdriver.Firefox, folder_helper: Folders, steps: FetchSteps) -> None:
+        """Actions on ``driver``; with --debug the page is saved to the download folder when one fails."""
+        self.driver, self.folder_helper, self.steps = driver, folder_helper, steps
+
+    def run(self, action: Callable, *args: object) -> object:
+        """Run ``action(*args)``; outside --debug its errors propagate as they are."""
+        while True:
+            try:
+                return action(*args)
+            except (LookupError, WebDriverException) as exc:
+                if not debug_mode():
+                    raise
+                answer = self.steps.ask(str(exc).strip(), self.notes())
+                if answer == 'r':
+                    continue
+                if answer == 'c':
+                    logger.warning('Skipped after error: %s', exc)
+                    return None
+                raise
+
+    def notes(self) -> list[str]:
+        """Save the page (screenshot and HTML) and say where, plus a hint when the browser can't be seen."""
+        notes = []
+        folder = Path(self.folder_helper.download)
+        try:
+            self.driver.save_screenshot(str(folder / 'datomatic-error.png'))
+            (folder / 'datomatic-error.html').write_text(self.driver.page_source, encoding='utf-8')
+            notes.append(f'Page saved to {folder / "datomatic-error.png"} and .html')
+        except (WebDriverException, OSError) as exc:
+            notes.append(f'Could not save the page: {exc}')
+        if config.getboolean('NOINTRO', 'headless', fallback=True):
+            notes.append('The browser is headless: run with --visible to see (and fix) the page before retrying')
+        return notes
 
 
 def total_steps() -> int:
@@ -288,7 +349,7 @@ def download_daily(folder_helper: Folders, steps: FetchSteps) -> None:
     """Download the Datomatic Love Pack; the browser is always closed, and failures raise SeedFetchError."""
     driver = start_browser(folder_helper)
     try:
-        request_daily(driver, folder_helper, steps)
+        request_daily(driver, folder_helper, steps, PageSteps(driver, folder_helper, steps))
     except LookupError as exc:
         msg = f'Datomatic page is not as expected (it may have changed): {exc}'
         raise SeedFetchError(msg) from exc
@@ -300,7 +361,20 @@ def download_daily(folder_helper: Folders, steps: FetchSteps) -> None:
             driver.quit()
 
 
-def request_daily(driver: webdriver.Firefox, folder_helper: Folders, steps: FetchSteps) -> None:
+def tick_category(driver: webdriver.Firefox, category: str, link: str) -> None:
+    """Tick the category's checkbox on the Daily page."""
+    checkbox = find_visible(driver, By.CSS_SELECTOR, f"input[name='{link}']", f'{category} checkbox')
+    if not checkbox.is_selected():
+        click_once(checkbox)
+        sleep_time()
+
+
+def click_visible(driver: webdriver.Firefox, by: str, selector: str, what: str) -> None:
+    """Click the only visible element matching the selector."""
+    click_once(find_visible(driver, by, selector, what))
+
+
+def request_daily(driver: webdriver.Firefox, folder_helper: Folders, steps: FetchSteps, page: PageSteps) -> None:
     """Walk Datomatic's pages to request and download the daily pack."""
     steps.step('Opening Datomatic')
     driver.get('https://www.google.com')
@@ -308,7 +382,7 @@ def request_daily(driver: webdriver.Firefox, folder_helper: Folders, steps: Fetc
     sleep_time()
 
     steps.step('Checking Terms and Conditions')
-    accept_terms(driver, steps)
+    page.run(accept_terms, driver, steps)
     if downloads_disabled(driver):
         steps.label('Downloads suspended')
         logger.debug(driver.page_source)
@@ -319,34 +393,29 @@ def request_daily(driver: webdriver.Firefox, folder_helper: Folders, steps: Fetc
 
     steps.step('Getting to file download page')
 
-    click_once(find_visible(driver, By.XPATH, "//a[contains(text(), 'Download')]", 'Download link'))
+    page.run(click_visible, driver, By.XPATH, "//a[contains(text(), 'Download')]", 'Download link')
 
     sleep_time()
-    click_once(find_visible(driver, By.XPATH, "//a[contains(text(), 'Daily')]", 'Daily link'))
+    page.run(click_visible, driver, By.XPATH, "//a[contains(text(), 'Daily')]", 'Daily link')
 
     steps.step('Including categories')
     sleep_time()
 
     for category, metadata in get_categories():
         steps.step(f'Including {category}')
-        selector = f"input[name='{metadata['link']}']"
-        checkbox = find_visible(driver, By.CSS_SELECTOR, selector, f'{category} checkbox')
-        if not checkbox.is_selected():
-            click_once(checkbox)
-            sleep_time()
+        page.run(tick_category, driver, category, metadata['link'])
 
     driver.execute_script('window.scrollTo(0, document.body.scrollHeight);')
     # now the name is daily_dl_2026-05-30 (with the date of the day)
     # <input type="submit" name="daily_dl_2026-05-30" value="Request">
     steps.step('Requesting the pack')
     request = "form input[type='submit'][value^='Request']"
-    click_once(find_visible(driver, By.CSS_SELECTOR, request, 'Request button'))
+    page.run(click_visible, driver, By.CSS_SELECTOR, request, 'Request button')
     sleep_time()
 
     steps.step('Downloading')
     sleep_time()
-    download_button = find_download_button(driver)
-    click_once(download_button)
+    page.run(lambda: click_once(find_download_button(driver)))
 
     steps.step('Waiting for download to finish')
     while not is_download_finished(folder_helper):
