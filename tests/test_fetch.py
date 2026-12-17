@@ -255,6 +255,8 @@ def test_debug_stop_raises_the_error(monkeypatch, tmp_path):
 
 def test_headless_hint(monkeypatch, tmp_path):
     page, _ = page_steps(monkeypatch, tmp_path, [])
+    if not config.has_section('NOINTRO'):  # no user config on CI
+        config.add_section('NOINTRO')
     monkeypatch.setitem(config['NOINTRO'], 'headless', 'true')
     assert any('--visible' in note for note in page.notes())
     monkeypatch.setitem(config['NOINTRO'], 'headless', 'false')
