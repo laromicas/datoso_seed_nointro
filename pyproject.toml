@@ -22,7 +22,7 @@ classifiers = [
     'Topic :: System :: Emulators',
 ]
 dependencies = [
-    "datoso>=1.4.0,<2",
+    "datoso>=2.0.0b2,<2.0.0b3",
     "rich>=15.0.0",
     "selenium==4.54.0",
 ]
