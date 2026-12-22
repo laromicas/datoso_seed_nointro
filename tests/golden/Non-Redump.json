@@ -1,0 +1,1022 @@
+{
+ "source": "Non-Redump",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Non-Redump - 3DO Interactive Multiplayer (20250115-113934).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "163",
+    "name": "Non-Redump - 3DO Interactive Multiplayer",
+    "description": "Non-Redump - 3DO Interactive Multiplayer",
+    "subset": "Non-Redump",
+    "version": "20250115-113934",
+    "author": "bikerspade, Hiccup, NovaAurora, Seventy7, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - 3DO Interactive Multiplayer",
+   "seed": "nointro",
+   "date": "20250115-113934",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Panasonic/3DO Interactive Multiplayer/ExtraDiscs",
+    "target": "Consoles/Panasonic/3DO Interactive Multiplayer/ExtraDiscs/Non-Redump - 3DO Interactive Multiplayer (20250115-113934).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - American Laser Games - 3DO-based Arcade (20260820-070929).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "493",
+    "name": "Non-Redump - American Laser Games - 3DO-based Arcade",
+    "description": "Non-Redump - American Laser Games - 3DO-based Arcade",
+    "subset": "Non-Redump",
+    "version": "20260820-070929",
+    "author": "nnssxx, Schrodinger",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - American Laser Games - 3DO-based Arcade",
+   "seed": "nointro",
+   "date": "20260820-070929",
+   "version": null,
+   "expected": {
+    "path": "Arcade/American Laser Games/3DO-based Arcade/ExtraDiscs",
+    "target": "Arcade/American Laser Games/3DO-based Arcade/ExtraDiscs/Non-Redump - American Laser Games - 3DO-based Arcade (20260820-070929).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Apple - Pippin (20261209-221237).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "152",
+    "name": "Non-Redump - Apple - Pippin",
+    "description": "Non-Redump - Apple - Pippin",
+    "subset": "Non-Redump",
+    "version": "20261209-221237",
+    "author": "1988reload, baldjared, bikerspade, buckwheat, Deterous, Hiccup, NovaAurora, Seventy7",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Apple - Pippin",
+   "seed": "nointro",
+   "date": "20261209-221237",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Apple-Bandai/Pippin/ExtraDiscs",
+    "target": "Consoles/Apple-Bandai/Pippin/ExtraDiscs/Non-Redump - Apple - Pippin (20261209-221237).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Atari - Jaguar CD Interactive Multimedia System (20260410-142118).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "153",
+    "name": "Non-Redump - Atari - Jaguar CD Interactive Multimedia System",
+    "description": "Non-Redump - Atari - Jaguar CD Interactive Multimedia System",
+    "subset": "Non-Redump",
+    "version": "20260410-142118",
+    "author": "Hiccup, NovaAurora, Seventy7",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Atari - Jaguar CD Interactive Multimedia System",
+   "seed": "nointro",
+   "date": "20260410-142118",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar CD/ExtraDiscs",
+    "target": "Consoles/Atari/Jaguar CD/ExtraDiscs/Non-Redump - Atari - Jaguar CD Interactive Multimedia System (20260410-142118).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Audio CD (20250702-072942).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "234",
+    "name": "Non-Redump - Audio CD",
+    "description": "Non-Redump - Audio CD",
+    "subset": "Non-Redump",
+    "version": "20250702-072942",
+    "author": "bikerspade, Gefflon, Hiccup, MeguCocoa, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Audio CD",
+   "seed": "nointro",
+   "date": "20250702-072942",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Audio CD/ExtraDiscs",
+    "target": "Other/Audio/Audio CD/ExtraDiscs/Non-Redump - Audio CD (20250702-072942).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - BD-Video (20260226-113122).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "296",
+    "name": "Non-Redump - BD-Video",
+    "description": "Non-Redump - BD-Video",
+    "subset": "Non-Redump",
+    "version": "20260226-113122",
+    "author": "Deterous, Hiccup, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - BD-Video",
+   "seed": "nointro",
+   "date": "20260226-113122",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/BD-Video/ExtraDiscs",
+    "target": "Other/Video/BD-Video/ExtraDiscs/Non-Redump - BD-Video (20260226-113122).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Bandai - Playdia Quick Interactive System (20260425-151425).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "475",
+    "name": "Non-Redump - Bandai - Playdia Quick Interactive System",
+    "description": "Non-Redump - Bandai - Playdia Quick Interactive System",
+    "subset": "Non-Redump",
+    "version": "20260425-151425",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Bandai - Playdia Quick Interactive System",
+   "seed": "nointro",
+   "date": "20260425-151425",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Bandai/Playdia Quick Interactive System/ExtraDiscs",
+    "target": "Consoles/Bandai/Playdia Quick Interactive System/ExtraDiscs/Non-Redump - Bandai - Playdia Quick Interactive System (20260425-151425).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Commodore - Amiga CD (20260519-113127).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "464",
+    "name": "Non-Redump - Commodore - Amiga CD",
+    "description": "Non-Redump - Commodore - Amiga CD",
+    "subset": "Non-Redump",
+    "version": "20260519-113127",
+    "author": "Gefflon, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Commodore - Amiga CD",
+   "seed": "nointro",
+   "date": "20260519-113127",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Amiga CD/ExtraDiscs",
+    "target": "Computer/Commodore/Amiga CD/ExtraDiscs/Non-Redump - Commodore - Amiga CD (20260519-113127).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Commodore - Amiga CD32 (20260428-082326).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "465",
+    "name": "Non-Redump - Commodore - Amiga CD32",
+    "description": "Non-Redump - Commodore - Amiga CD32",
+    "subset": "Non-Redump",
+    "version": "20260428-082326",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Commodore - Amiga CD32",
+   "seed": "nointro",
+   "date": "20260428-082326",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Amiga CD32/ExtraDiscs",
+    "target": "Computer/Commodore/Amiga CD32/ExtraDiscs/Non-Redump - Commodore - Amiga CD32 (20260428-082326).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Commodore - Amiga CDTV (20260409-113726).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "466",
+    "name": "Non-Redump - Commodore - Amiga CDTV",
+    "description": "Non-Redump - Commodore - Amiga CDTV",
+    "subset": "Non-Redump",
+    "version": "20260409-113726",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Commodore - Amiga CDTV",
+   "seed": "nointro",
+   "date": "20260409-113726",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Amiga CDTV/ExtraDiscs",
+    "target": "Computer/Commodore/Amiga CDTV/ExtraDiscs/Non-Redump - Commodore - Amiga CDTV (20260409-113726).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - DVD-Video (20260726-104558).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "154",
+    "name": "Non-Redump - DVD-Video",
+    "description": "Non-Redump - DVD-Video",
+    "subset": "Non-Redump",
+    "version": "20260726-104558",
+    "author": "bikerspade, Gefflon, Hiccup, MeguCocoa, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - DVD-Video",
+   "seed": "nointro",
+   "date": "20260726-104558",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/DVD-Video/ExtraDiscs",
+    "target": "Other/Video/DVD-Video/ExtraDiscs/Non-Redump - DVD-Video (20260726-104558).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Hasbro - iON Educational Gaming System (20261119-085007).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "403",
+    "name": "Non-Redump - Hasbro - iON Educational Gaming System",
+    "description": "Non-Redump - Hasbro - iON Educational Gaming System",
+    "subset": "Non-Redump",
+    "version": "20261119-085007",
+    "author": "C. V. Reynolds, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Hasbro - iON Educational Gaming System",
+   "seed": "nointro",
+   "date": "20261119-085007",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Hasbro/iON Educational Gaming System/ExtraDiscs",
+    "target": "Consoles/Hasbro/iON Educational Gaming System/ExtraDiscs/Non-Redump - Hasbro - iON Educational Gaming System (20261119-085007).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - IBM - PC Compatible (Discs) (20261217-211351).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "155",
+    "name": "Non-Redump - IBM - PC Compatible (Discs)",
+    "description": "Non-Redump - IBM - PC Compatible (Discs)",
+    "subset": "Non-Redump",
+    "version": "20261217-211351",
+    "author": "1988reload, Arctic Circle System, bikerspade, Hiccup, MeguCocoa, NovaAurora, rarenight, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - IBM - PC Compatible (Discs)",
+   "seed": "nointro",
+   "date": "20261217-211351",
+   "version": null,
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Discs/ExtraDiscs",
+    "target": "Computer/IBM/PC and Compatibles/Discs/ExtraDiscs/Non-Redump - IBM - PC Compatible (Discs) (20261217-211351).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - IBM - PC Compatible (Discs) (Hentai) (20230818-230002).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "238",
+    "name": "Non-Redump - IBM - PC Compatible (Discs) (Hentai)",
+    "description": "Non-Redump - IBM - PC Compatible (Discs) (Hentai)",
+    "subset": "Non-Redump",
+    "version": "20230818-230002",
+    "author": "MeguCocoa",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - IBM - PC Compatible (Discs) (Hentai)",
+   "seed": "nointro",
+   "date": "20230818-230002",
+   "version": null,
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Discs/Hentai/ExtraDiscs",
+    "target": "Computer/IBM/PC and Compatibles/Discs/Hentai/ExtraDiscs/Non-Redump - IBM - PC Compatible (Discs) (Hentai) (20230818-230002).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Konami - M2 (20251001-063347).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "468",
+    "name": "Non-Redump - Konami - M2",
+    "description": "Non-Redump - Konami - M2",
+    "subset": "Non-Redump",
+    "version": "20251001-063347",
+    "author": "Schrodinger",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Konami - M2",
+   "seed": "nointro",
+   "date": "20251001-063347",
+   "version": null,
+   "expected": {
+    "path": "Arcade/Konami/M2/ExtraDiscs",
+    "target": "Arcade/Konami/M2/ExtraDiscs/Non-Redump - Konami - M2 (20251001-063347).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Microsoft - MSX (20260430-153136).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "480",
+    "name": "Non-Redump - Microsoft - MSX",
+    "description": "Non-Redump - Microsoft - MSX",
+    "subset": "Non-Redump",
+    "version": "20260430-153136",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Microsoft - MSX",
+   "seed": "nointro",
+   "date": "20260430-153136",
+   "version": null,
+   "expected": {
+    "path": "Computer/Microsoft/MSX/ExtraDiscs",
+    "target": "Computer/Microsoft/MSX/ExtraDiscs/Non-Redump - Microsoft - MSX (20260430-153136).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Microsoft - Pocket PC (20260415-144800).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "294",
+    "name": "Non-Redump - Microsoft - Pocket PC",
+    "description": "Non-Redump - Microsoft - Pocket PC",
+    "subset": "Non-Redump",
+    "version": "20260415-144800",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Microsoft - Pocket PC",
+   "seed": "nointro",
+   "date": "20260415-144800",
+   "version": null,
+   "expected": {
+    "path": "Mobile/Microsoft/Pocket PC/ExtraDiscs",
+    "target": "Mobile/Microsoft/Pocket PC/ExtraDiscs/Non-Redump - Microsoft - Pocket PC (20260415-144800).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Microsoft - Xbox (20251215-001810).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "156",
+    "name": "Non-Redump - Microsoft - Xbox",
+    "description": "Non-Redump - Microsoft - Xbox",
+    "subset": "Non-Redump",
+    "version": "20251215-001810",
+    "author": "Deterous, Hiccup, rarenight",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Microsoft - Xbox",
+   "seed": "nointro",
+   "date": "20251215-001810",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox/ExtraDiscs",
+    "target": "Consoles/Microsoft/Xbox/ExtraDiscs/Non-Redump - Microsoft - Xbox (20251215-001810).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Microsoft - Xbox 360 (20261116-003023).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "157",
+    "name": "Non-Redump - Microsoft - Xbox 360",
+    "description": "Non-Redump - Microsoft - Xbox 360",
+    "subset": "Non-Redump",
+    "version": "20261116-003023",
+    "author": "1988reload, bikerspade, Deterous, Hiccup, MeguCocoa, NovaAurora, rarenight, SonGoku, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Microsoft - Xbox 360",
+   "seed": "nointro",
+   "date": "20261116-003023",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox 360/ExtraDiscs",
+    "target": "Consoles/Microsoft/Xbox 360/ExtraDiscs/Non-Redump - Microsoft - Xbox 360 (20261116-003023).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - NEC - PC Engine CD + TurboGrafx CD (20260413-190451).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "159",
+    "name": "Non-Redump - NEC - PC Engine CD + TurboGrafx CD",
+    "description": "Non-Redump - NEC - PC Engine CD + TurboGrafx CD",
+    "subset": "Non-Redump",
+    "version": "20260413-190451",
+    "author": "baldjared, bikerspade, Hiccup, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - NEC - PC Engine CD + TurboGrafx CD",
+   "seed": "nointro",
+   "date": "20260413-190451",
+   "version": null,
+   "expected": {
+    "path": "Consoles/NEC/PC Engine CD & TurboGrafx CD/ExtraDiscs",
+    "target": "Consoles/NEC/PC Engine CD & TurboGrafx CD/ExtraDiscs/Non-Redump - NEC - PC Engine CD + TurboGrafx CD (20260413-190451).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - NEC - PC-88 series (20230330-093338).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "405",
+    "name": "Non-Redump - NEC - PC-88 series",
+    "description": "Non-Redump - NEC - PC-88 series",
+    "subset": "Non-Redump",
+    "version": "20230330-093338",
+    "author": "Hiccup, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - NEC - PC-88 series",
+   "seed": "nointro",
+   "date": "20230330-093338",
+   "version": null,
+   "expected": {
+    "path": "Computer/NEC/PC-88 series/ExtraDiscs",
+    "target": "Computer/NEC/PC-88 series/ExtraDiscs/Non-Redump - NEC - PC-88 series (20230330-093338).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Nintendo - Nintendo GameCube (20261127-002036).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "160",
+    "name": "Non-Redump - Nintendo - Nintendo GameCube",
+    "description": "Non-Redump - Nintendo - Nintendo GameCube",
+    "subset": "Non-Redump",
+    "version": "20261127-002036",
+    "author": "Arctic Circle System, bikerspade, Gefflon, Hiccup, NovaAurora, rarenight, relax, Seventy7, togemet2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Nintendo - Nintendo GameCube",
+   "seed": "nointro",
+   "date": "20261127-002036",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/GameCube/ExtraDiscs",
+    "target": "Consoles/Nintendo/GameCube/ExtraDiscs/Non-Redump - Nintendo - Nintendo GameCube (20261127-002036).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Nintendo - Wii (20260824-185457).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "161",
+    "name": "Non-Redump - Nintendo - Wii",
+    "description": "Non-Redump - Nintendo - Wii",
+    "subset": "Non-Redump",
+    "version": "20260824-185457",
+    "author": "Gefflon, Hiccup, NovaAurora, rarenight, relax",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Nintendo - Wii",
+   "seed": "nointro",
+   "date": "20260824-185457",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/ExtraDiscs",
+    "target": "Consoles/Nintendo/Wii/ExtraDiscs/Non-Redump - Nintendo - Wii (20260824-185457).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Nintendo - Wii U (20260312-235110).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "162",
+    "name": "Non-Redump - Nintendo - Wii U",
+    "description": "Non-Redump - Nintendo - Wii U",
+    "subset": "Non-Redump",
+    "version": "20260312-235110",
+    "author": "Deterous, Hiccup, NovaAurora, number",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Nintendo - Wii U",
+   "seed": "nointro",
+   "date": "20260312-235110",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii U/ExtraDiscs",
+    "target": "Consoles/Nintendo/Wii U/ExtraDiscs/Non-Redump - Nintendo - Wii U (20260312-235110).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Panasonic - M2 (20260428-114102).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "469",
+    "name": "Non-Redump - Panasonic - M2",
+    "description": "Non-Redump - Panasonic - M2",
+    "subset": "Non-Redump",
+    "version": "20260428-114102",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Panasonic - M2",
+   "seed": "nointro",
+   "date": "20260428-114102",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Panasonic/M2/ExtraDiscs",
+    "target": "Consoles/Panasonic/M2/ExtraDiscs/Non-Redump - Panasonic - M2 (20260428-114102).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Philips - CD-i (20260429-044928).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "164",
+    "name": "Non-Redump - Philips - CD-i",
+    "description": "Non-Redump - Philips - CD-i",
+    "subset": "Non-Redump",
+    "version": "20260429-044928",
+    "author": "bikerspade, Hiccup, MeguCocoa, norkmetnoil577, NovaAurora, rarenight, Schrodinger, Seventy7, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Philips - CD-i",
+   "seed": "nointro",
+   "date": "20260429-044928",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Philips/CD-i/ExtraDiscs",
+    "target": "Consoles/Philips/CD-i/ExtraDiscs/Non-Redump - Philips - CD-i (20260429-044928).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sega - Dreamcast (20260411-182542).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "165",
+    "name": "Non-Redump - Sega - Dreamcast",
+    "description": "Non-Redump - Sega - Dreamcast",
+    "subset": "Non-Redump",
+    "version": "20260411-182542",
+    "author": "Arctic Circle System, bikerspade, FakeShemp, Hiccup, NovaAurora, rarenight, Seventy7, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sega - Dreamcast",
+   "seed": "nointro",
+   "date": "20260411-182542",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Dreamcast/ExtraDiscs",
+    "target": "Consoles/Sega/Dreamcast/ExtraDiscs/Non-Redump - Sega - Dreamcast (20260411-182542).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sega - Sega Mega CD + Sega CD (20260413-193714).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "166",
+    "name": "Non-Redump - Sega - Sega Mega CD + Sega CD",
+    "description": "Non-Redump - Sega - Sega Mega CD + Sega CD",
+    "subset": "Non-Redump",
+    "version": "20260413-193714",
+    "author": "bikerspade, Hiccup, NovaAurora, Seventy7",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sega - Sega Mega CD + Sega CD",
+   "seed": "nointro",
+   "date": "20260413-193714",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Mega CD & Sega CD/ExtraDiscs",
+    "target": "Consoles/Sega/Mega CD & Sega CD/ExtraDiscs/Non-Redump - Sega - Sega Mega CD + Sega CD (20260413-193714).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sega - Sega Saturn (20260306-190347).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "167",
+    "name": "Non-Redump - Sega - Sega Saturn",
+    "description": "Non-Redump - Sega - Sega Saturn",
+    "subset": "Non-Redump",
+    "version": "20260306-190347",
+    "author": "bikerspade, Hiccup, NovaAurora, Seventy7",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sega - Sega Saturn",
+   "seed": "nointro",
+   "date": "20260306-190347",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Saturn/ExtraDiscs",
+    "target": "Consoles/Sega/Saturn/ExtraDiscs/Non-Redump - Sega - Sega Saturn (20260306-190347).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sony - PlayStation (20261208-070951).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "168",
+    "name": "Non-Redump - Sony - PlayStation",
+    "description": "Non-Redump - Sony - PlayStation",
+    "subset": "Non-Redump",
+    "version": "20261208-070951",
+    "author": "1988reload, baldjared, bikerspade, C. V. Reynolds, Deterous, Gefflon, Hiccup, MeguCocoa, norkmetnoil577, NovaAurora, rarenight, Seventy7, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sony - PlayStation",
+   "seed": "nointro",
+   "date": "20261208-070951",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation/ExtraDiscs",
+    "target": "Consoles/Sony/PlayStation/ExtraDiscs/Non-Redump - Sony - PlayStation (20261208-070951).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sony - PlayStation 2 (20261119-085150).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "169",
+    "name": "Non-Redump - Sony - PlayStation 2",
+    "description": "Non-Redump - Sony - PlayStation 2",
+    "subset": "Non-Redump",
+    "version": "20261119-085150",
+    "author": "bikerspade, buckwheat, C. V. Reynolds, Deterous, Gefflon, Hiccup, Jarvik7, norkmetnoil577, NovaAurora, rarenight, Seventy7",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sony - PlayStation 2",
+   "seed": "nointro",
+   "date": "20261119-085150",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 2/ExtraDiscs",
+    "target": "Consoles/Sony/PlayStation 2/ExtraDiscs/Non-Redump - Sony - PlayStation 2 (20261119-085150).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sony - PlayStation 3 (20261028-100912).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "170",
+    "name": "Non-Redump - Sony - PlayStation 3",
+    "description": "Non-Redump - Sony - PlayStation 3",
+    "subset": "Non-Redump",
+    "version": "20261028-100912",
+    "author": "Hiccup, NovaAurora, Schrodinger",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sony - PlayStation 3",
+   "seed": "nointro",
+   "date": "20261028-100912",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 3/ExtraDiscs",
+    "target": "Consoles/Sony/PlayStation 3/ExtraDiscs/Non-Redump - Sony - PlayStation 3 (20261028-100912).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sony - PlayStation Portable (20261116-002916).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "62",
+    "name": "Non-Redump - Sony - PlayStation Portable",
+    "description": "Non-Redump - Sony - PlayStation Portable",
+    "subset": "Non-Redump",
+    "version": "20261116-002916",
+    "author": "1988reload, bikerspade, buckwheat, C. V. Reynolds, chillerecke, Deterous, diego-rbb, DirkDagger, einstein95, Gefflon, Gintoki, Hiccup, hking0036, jimmsu, MeguCocoa, norkmetnoil577, NovaAurora, rarenight, RetroGamer, Rifu, Seventy7, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sony - PlayStation Portable",
+   "seed": "nointro",
+   "date": "20261116-002916",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/ExtraDiscs",
+    "target": "Consoles/Sony/PlayStation Portable/ExtraDiscs/Non-Redump - Sony - PlayStation Portable (20261116-002916).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - Sony Electronic Book (20260628-151941).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "299",
+    "name": "Non-Redump - Sony Electronic Book",
+    "description": "Non-Redump - Sony Electronic Book",
+    "subset": "Non-Redump",
+    "version": "20260628-151941",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - Sony Electronic Book",
+   "seed": "nointro",
+   "date": "20260628-151941",
+   "version": null,
+   "expected": {
+    "path": "Other/Book/Sony/Electronic Book/ExtraDiscs",
+    "target": "Other/Book/Sony/Electronic Book/ExtraDiscs/Non-Redump - Sony Electronic Book (20260628-151941).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - VM Labs - NUON (20250226-121737).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "458",
+    "name": "Non-Redump - VM Labs - NUON",
+    "description": "Non-Redump - VM Labs - NUON",
+    "subset": "Non-Redump",
+    "version": "20250226-121737",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - VM Labs - NUON",
+   "seed": "nointro",
+   "date": "20250226-121737",
+   "version": null,
+   "expected": {
+    "path": "Consoles/VM Labs/NUON/ExtraDiscs",
+    "target": "Consoles/VM Labs/NUON/ExtraDiscs/Non-Redump - VM Labs - NUON (20250226-121737).dat"
+   }
+  },
+  {
+   "file": "Non-Redump - ZAPiT Games - Game Wave Family Entertainment System (20260621-151053).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "270",
+    "name": "Non-Redump - ZAPiT Games - Game Wave Family Entertainment System",
+    "description": "Non-Redump - ZAPiT Games - Game Wave Family Entertainment System",
+    "subset": "Non-Redump",
+    "version": "20260621-151053",
+    "author": "Hiccup, NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Non-Redump - ZAPiT Games - Game Wave Family Entertainment System",
+   "seed": "nointro",
+   "date": "20260621-151053",
+   "version": null,
+   "expected": {
+    "path": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/ExtraDiscs",
+    "target": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/ExtraDiscs/Non-Redump - ZAPiT Games - Game Wave Family Entertainment System (20260621-151053).dat"
+   }
+  }
+ ]
+}

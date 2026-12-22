@@ -1,0 +1,506 @@
+{
+ "source": "Source Code",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Source Code - Apple - II (20230107-005706).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "222",
+    "name": "Source Code - Apple - II",
+    "description": "Source Code - Apple - II",
+    "subset": "Source Code",
+    "version": "20230107-005706",
+    "author": "MeguCocoa",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Apple - II",
+   "seed": "nointro",
+   "date": "20230107-005706",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Apple/Apple II",
+    "target": "Other/Source Code/Apple/Apple II/Source Code - Apple - II (20230107-005706).dat"
+   }
+  },
+  {
+   "file": "Source Code - Apple - IIGS (20211204-095754).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "218",
+    "name": "Source Code - Apple - IIGS",
+    "description": "Source Code - Apple - IIGS",
+    "subset": "Source Code",
+    "version": "20211204-095754",
+    "author": "MeguCocoa",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Apple - IIGS",
+   "seed": "nointro",
+   "date": "20211204-095754",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Apple/Apple IIGS",
+    "target": "Other/Source Code/Apple/Apple IIGS/Source Code - Apple - IIGS (20211204-095754).dat"
+   }
+  },
+  {
+   "file": "Source Code - Arcade (20230201-090236).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "400",
+    "name": "Source Code - Arcade",
+    "description": "Source Code - Arcade",
+    "subset": "Source Code",
+    "version": "20230201-090236",
+    "author": "Hiccup",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Arcade",
+   "seed": "nointro",
+   "date": "20230201-090236",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Arcade",
+    "target": "Other/Source Code/Arcade/Source Code - Arcade (20230201-090236).dat"
+   }
+  },
+  {
+   "file": "Source Code - Atari - 8-bit Family (20230107-012326).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "217",
+    "name": "Source Code - Atari - 8-bit Family",
+    "description": "Source Code - Atari - 8-bit Family",
+    "subset": "Source Code",
+    "version": "20230107-012326",
+    "author": "MeguCocoa",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Atari - 8-bit Family",
+   "seed": "nointro",
+   "date": "20230107-012326",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Atari/8-bit Family/Floppies",
+    "target": "Other/Source Code/Atari/8-bit Family/Floppies/Source Code - Atari - 8-bit Family (20230107-012326).dat"
+   }
+  },
+  {
+   "file": "Source Code - Atari - Atari 2600 (20240806-224451).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "255",
+    "name": "Source Code - Atari - Atari 2600",
+    "description": "Source Code - Atari - Atari 2600",
+    "subset": "Source Code",
+    "version": "20240806-224451",
+    "author": "Arctic Circle System, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Atari - Atari 2600",
+   "seed": "nointro",
+   "date": "20240806-224451",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Atari/2600",
+    "target": "Other/Source Code/Atari/2600/Source Code - Atari - Atari 2600 (20240806-224451).dat"
+   }
+  },
+  {
+   "file": "Source Code - IBM - PC and Compatibles (20241224-090317).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "178",
+    "name": "Source Code - IBM - PC and Compatibles",
+    "description": "Source Code - IBM - PC and Compatibles",
+    "subset": "Source Code",
+    "version": "20241224-090317",
+    "author": "baldjared, FakeShemp, Hiccup, MisterSheeple, NovaAurora, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - IBM - PC and Compatibles",
+   "seed": "nointro",
+   "date": "20241224-090317",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/IBM/PC and Compatibles",
+    "target": "Other/Source Code/IBM/PC and Compatibles/Source Code - IBM - PC and Compatibles (20241224-090317).dat"
+   }
+  },
+  {
+   "file": "Source Code - Mobile - Palm OS (20220805-104242).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "269",
+    "name": "Source Code - Mobile - Palm OS",
+    "description": "Source Code - Mobile - Palm OS",
+    "subset": "Source Code",
+    "version": "20220805-104242",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Mobile - Palm OS",
+   "seed": "nointro",
+   "date": "20220805-104242",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Palm/Palm OS/Roms",
+    "target": "Other/Source Code/Palm/Palm OS/Roms/Source Code - Mobile - Palm OS (20220805-104242).dat"
+   }
+  },
+  {
+   "file": "Source Code - Nintendo - Game Boy Advance (20230107-011927).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "186",
+    "name": "Source Code - Nintendo - Game Boy Advance",
+    "description": "Source Code - Nintendo - Game Boy Advance",
+    "subset": "Source Code",
+    "version": "20230107-011927",
+    "author": "Hiccup, togemet2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Nintendo - Game Boy Advance",
+   "seed": "nointro",
+   "date": "20230107-011927",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Nintendo/Game Boy Advance",
+    "target": "Other/Source Code/Nintendo/Game Boy Advance/Source Code - Nintendo - Game Boy Advance (20230107-011927).dat"
+   }
+  },
+  {
+   "file": "Source Code - Nintendo - Game Boy Color (20250313-191959).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "176",
+    "name": "Source Code - Nintendo - Game Boy Color",
+    "description": "Source Code - Nintendo - Game Boy Color",
+    "subset": "Source Code",
+    "version": "20250313-191959",
+    "author": "Arctic Circle System, Hiccup, togemet2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Nintendo - Game Boy Color",
+   "seed": "nointro",
+   "date": "20250313-191959",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Nintendo/Game Boy Color",
+    "target": "Other/Source Code/Nintendo/Game Boy Color/Source Code - Nintendo - Game Boy Color (20250313-191959).dat"
+   }
+  },
+  {
+   "file": "Source Code - Nintendo - Nintendo DS (20220204-041058).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "177",
+    "name": "Source Code - Nintendo - Nintendo DS",
+    "description": "Source Code - Nintendo - Nintendo DS",
+    "subset": "Source Code",
+    "version": "20220204-041058",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Nintendo - Nintendo DS",
+   "seed": "nointro",
+   "date": "20220204-041058",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Nintendo/Nintendo DS",
+    "target": "Other/Source Code/Nintendo/Nintendo DS/Source Code - Nintendo - Nintendo DS (20220204-041058).dat"
+   }
+  },
+  {
+   "file": "Source Code - Nintendo - Nintendo Entertainment System (20230107-011201).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "173",
+    "name": "Source Code - Nintendo - Nintendo Entertainment System",
+    "description": "Source Code - Nintendo - Nintendo Entertainment System",
+    "subset": "Source Code",
+    "version": "20230107-011201",
+    "author": "Hiccup, MeguCocoa, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Nintendo - Nintendo Entertainment System",
+   "seed": "nointro",
+   "date": "20230107-011201",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Nintendo/Nintendo Entertainment System",
+    "target": "Other/Source Code/Nintendo/Nintendo Entertainment System/Source Code - Nintendo - Nintendo Entertainment System (20230107-011201).dat"
+   }
+  },
+  {
+   "file": "Source Code - Nintendo - Nintendo GameCube (20220309-093302).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "192",
+    "name": "Source Code - Nintendo - Nintendo GameCube",
+    "description": "Source Code - Nintendo - Nintendo GameCube",
+    "subset": "Source Code",
+    "version": "20220309-093302",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Nintendo - Nintendo GameCube",
+   "seed": "nointro",
+   "date": "20220309-093302",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Nintendo/GameCube",
+    "target": "Other/Source Code/Nintendo/GameCube/Source Code - Nintendo - Nintendo GameCube (20220309-093302).dat"
+   }
+  },
+  {
+   "file": "Source Code - Nintendo - Super Nintendo Entertainment System (20230107-012046).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "174",
+    "name": "Source Code - Nintendo - Super Nintendo Entertainment System",
+    "description": "Source Code - Nintendo - Super Nintendo Entertainment System",
+    "subset": "Source Code",
+    "version": "20230107-012046",
+    "author": "Hiccup, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Nintendo - Super Nintendo Entertainment System",
+   "seed": "nointro",
+   "date": "20230107-012046",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Nintendo/Super Nintendo Entertainment System",
+    "target": "Other/Source Code/Nintendo/Super Nintendo Entertainment System/Source Code - Nintendo - Super Nintendo Entertainment System (20230107-012046).dat"
+   }
+  },
+  {
+   "file": "Source Code - Panasonic - 3DO Interactive Multiplayer (20250820-041043).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "230",
+    "name": "Source Code - Panasonic - 3DO Interactive Multiplayer",
+    "description": "Source Code - Panasonic - 3DO Interactive Multiplayer",
+    "subset": "Source Code",
+    "version": "20250820-041043",
+    "author": "FakeShemp, Schrodinger, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Panasonic - 3DO Interactive Multiplayer",
+   "seed": "nointro",
+   "date": "20250820-041043",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Panasonic/3DO Interactive Multiplayer",
+    "target": "Other/Source Code/Panasonic/3DO Interactive Multiplayer/Source Code - Panasonic - 3DO Interactive Multiplayer (20250820-041043).dat"
+   }
+  },
+  {
+   "file": "Source Code - Panasonic - M2 (20250820-043229).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "467",
+    "name": "Source Code - Panasonic - M2",
+    "description": "Source Code - Panasonic - M2",
+    "subset": "Source Code",
+    "version": "20250820-043229",
+    "author": "Schrodinger",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Panasonic - M2",
+   "seed": "nointro",
+   "date": "20250820-043229",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Panasonic/M2",
+    "target": "Other/Source Code/Panasonic/M2/Source Code - Panasonic - M2 (20250820-043229).dat"
+   }
+  },
+  {
+   "file": "Source Code - Sega - DreamCast (20230107-012643).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "223",
+    "name": "Source Code - Sega - DreamCast",
+    "description": "Source Code - Sega - DreamCast",
+    "subset": "Source Code",
+    "version": "20230107-012643",
+    "author": "Hiccup, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Sega - DreamCast",
+   "seed": "nointro",
+   "date": "20230107-012643",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Sega/DreamCast",
+    "target": "Other/Source Code/Sega/DreamCast/Source Code - Sega - DreamCast (20230107-012643).dat"
+   }
+  },
+  {
+   "file": "Source Code - VM Labs - NUON (20220609-185850).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "273",
+    "name": "Source Code - VM Labs - NUON",
+    "description": "Source Code - VM Labs - NUON",
+    "subset": "Source Code",
+    "version": "20220609-185850",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - VM Labs - NUON",
+   "seed": "nointro",
+   "date": "20220609-185850",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/VM Labs/NUON",
+    "target": "Other/Source Code/VM Labs/NUON/Source Code - VM Labs - NUON (20220609-185850).dat"
+   }
+  },
+  {
+   "file": "Source Code - Various (20261124-075825).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "193",
+    "name": "Source Code - Various",
+    "description": "Source Code - Various",
+    "subset": "Source Code",
+    "version": "20261124-075825",
+    "author": "FakeShemp, Gefflon, Hiccup, rarenight, SonGoku, TwoSpacesSG, xprism",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Various",
+   "seed": "nointro",
+   "date": "20261124-075825",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Various",
+    "target": "Other/Source Code/Various/Source Code - Various (20261124-075825).dat"
+   }
+  }
+ ]
+}

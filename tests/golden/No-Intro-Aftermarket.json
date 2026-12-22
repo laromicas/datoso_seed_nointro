@@ -1,0 +1,1376 @@
+{
+ "source": "No-Intro/Aftermarket",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Amstrad - CPC (Flux) (Aftermarket) (20261102-134000).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "250",
+    "name": "Amstrad - CPC (Flux) (Aftermarket)",
+    "description": "Amstrad - CPC (Flux) (Aftermarket)",
+    "version": "20261102-134000",
+    "author": "Arctic Circle System, FakeShemp, MeguCocoa, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Amstrad - CPC (Flux) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261102-134000",
+   "version": null,
+   "expected": {
+    "path": "Computer/Amstrad/CPC/Flux/Aftermarket",
+    "target": "Computer/Amstrad/CPC/Flux/Aftermarket/Amstrad - CPC (Flux) (Aftermarket) (20261102-134000).dat"
+   }
+  },
+  {
+   "file": "Amstrad - CPC (Misc) (Aftermarket) (20261102-134000).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "250",
+    "name": "Amstrad - CPC (Misc) (Aftermarket)",
+    "description": "Amstrad - CPC (Misc) (Aftermarket)",
+    "version": "20261102-134000",
+    "author": "Arctic Circle System, FakeShemp, MeguCocoa, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Amstrad - CPC (Misc) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261102-134000",
+   "version": null,
+   "expected": {
+    "path": "Computer/Amstrad/CPC/Misc/Aftermarket",
+    "target": "Computer/Amstrad/CPC/Misc/Aftermarket/Amstrad - CPC (Misc) (Aftermarket) (20261102-134000).dat"
+   }
+  },
+  {
+   "file": "Atari - 8-bit Family (Aftermarket) (20260918-122830).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "203",
+    "name": "Atari - 8-bit Family (Aftermarket)",
+    "description": "Atari - 8-bit Family (Aftermarket)",
+    "version": "20260918-122830",
+    "author": "Arctic Circle System, FakeShemp, Gefflon, MeguCocoa, rarenight, smesgr, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - 8-bit Family (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260918-122830",
+   "version": null,
+   "expected": {
+    "path": "Computer/Atari/8-bit Family/Aftermarket",
+    "target": "Computer/Atari/8-bit Family/Aftermarket/Atari - 8-bit Family (Aftermarket) (20260918-122830).dat"
+   }
+  },
+  {
+   "file": "Atari - 8-bit Family (Kryoflux) (Aftermarket) (20260918-122830).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "203",
+    "name": "Atari - 8-bit Family (Kryoflux) (Aftermarket)",
+    "description": "Atari - 8-bit Family (Kryoflux) (Aftermarket)",
+    "version": "20260918-122830",
+    "author": "Arctic Circle System, FakeShemp, Gefflon, MeguCocoa, rarenight, smesgr, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - 8-bit Family (Kryoflux) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260918-122830",
+   "version": null,
+   "expected": {
+    "path": "Computer/Atari/8-bit Family/Kryoflux/Aftermarket",
+    "target": "Computer/Atari/8-bit Family/Kryoflux/Aftermarket/Atari - 8-bit Family (Kryoflux) (Aftermarket) (20260918-122830).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari 2600 (Aftermarket) (20261210-162642).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "88",
+    "name": "Atari - Atari 2600 (Aftermarket)",
+    "description": "Atari - Atari 2600 (Aftermarket)",
+    "version": "20261210-162642",
+    "author": "1988reload, ajshell1, Arctic Circle System, bikerspade, C. V. Reynolds, FakeShemp, Flashfire42, Gefflon, Hiccup, nnssxx, number, omonim2007, Psychofox11, psykopat, rarenight, relax, RetroUprising, root, smesgr, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari 2600 (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261210-162642",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/2600/Aftermarket",
+    "target": "Consoles/Atari/2600/Aftermarket/Atari - Atari 2600 (Aftermarket) (20261210-162642).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari 7800 (A78) (Aftermarket) (20260903-044143).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "74",
+    "name": "Atari - Atari 7800 (A78) (Aftermarket)",
+    "description": "Atari - Atari 7800 (A78) (Aftermarket)",
+    "version": "20260903-044143",
+    "author": "Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, nnssxx, omonim2007, Psychofox11, psykopat, rarenight, relax, smesgr, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari 7800 (A78) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260903-044143",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/7800/A78/Aftermarket",
+    "target": "Consoles/Atari/7800/A78/Aftermarket/Atari - Atari 7800 (A78) (Aftermarket) (20260903-044143).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari 7800 (BIN) (Aftermarket) (20260903-044143).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "74",
+    "name": "Atari - Atari 7800 (BIN) (Aftermarket)",
+    "description": "Atari - Atari 7800 (BIN) (Aftermarket)",
+    "version": "20260903-044143",
+    "author": "Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, nnssxx, omonim2007, Psychofox11, psykopat, rarenight, relax, smesgr, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari 7800 (BIN) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260903-044143",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/7800/BIN/Aftermarket",
+    "target": "Consoles/Atari/7800/BIN/Aftermarket/Atari - Atari 7800 (BIN) (Aftermarket) (20260903-044143).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Jaguar (ABS) (Aftermarket) (20261112-031251).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "2",
+    "name": "Atari - Atari Jaguar (ABS) (Aftermarket)",
+    "description": "Atari - Atari Jaguar (ABS) (Aftermarket)",
+    "version": "20261112-031251",
+    "author": "1988reload, Arctic Circle System, baldjared, BigFred, BitLooter, EggmanPEI, Gefflon, halftheisland, Hiccup, NovaAurora, omonim2007, Psychofox11, rarenight, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Jaguar (ABS) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-031251",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar/ABS/Aftermarket",
+    "target": "Consoles/Atari/Jaguar/ABS/Aftermarket/Atari - Atari Jaguar (ABS) (Aftermarket) (20261112-031251).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Jaguar (COF) (Aftermarket) (20261112-031251).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "2",
+    "name": "Atari - Atari Jaguar (COF) (Aftermarket)",
+    "description": "Atari - Atari Jaguar (COF) (Aftermarket)",
+    "version": "20261112-031251",
+    "author": "1988reload, Arctic Circle System, baldjared, BigFred, BitLooter, EggmanPEI, Gefflon, halftheisland, Hiccup, NovaAurora, omonim2007, Psychofox11, rarenight, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Jaguar (COF) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-031251",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar/COF/Aftermarket",
+    "target": "Consoles/Atari/Jaguar/COF/Aftermarket/Atari - Atari Jaguar (COF) (Aftermarket) (20261112-031251).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Jaguar (J64) (Aftermarket) (20261112-031251).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "2",
+    "name": "Atari - Atari Jaguar (J64) (Aftermarket)",
+    "description": "Atari - Atari Jaguar (J64) (Aftermarket)",
+    "version": "20261112-031251",
+    "author": "1988reload, Arctic Circle System, baldjared, BigFred, BitLooter, EggmanPEI, Gefflon, halftheisland, Hiccup, NovaAurora, omonim2007, Psychofox11, rarenight, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Jaguar (J64) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-031251",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar/J64/Aftermarket",
+    "target": "Consoles/Atari/Jaguar/J64/Aftermarket/Atari - Atari Jaguar (J64) (Aftermarket) (20261112-031251).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Jaguar (JAG) (Aftermarket) (20261112-031251).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "2",
+    "name": "Atari - Atari Jaguar (JAG) (Aftermarket)",
+    "description": "Atari - Atari Jaguar (JAG) (Aftermarket)",
+    "version": "20261112-031251",
+    "author": "1988reload, Arctic Circle System, baldjared, BigFred, BitLooter, EggmanPEI, Gefflon, halftheisland, Hiccup, NovaAurora, omonim2007, Psychofox11, rarenight, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Jaguar (JAG) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-031251",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar/JAG/Aftermarket",
+    "target": "Consoles/Atari/Jaguar/JAG/Aftermarket/Atari - Atari Jaguar (JAG) (Aftermarket) (20261112-031251).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Jaguar (ROM) (Aftermarket) (20261112-031251).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "2",
+    "name": "Atari - Atari Jaguar (ROM) (Aftermarket)",
+    "description": "Atari - Atari Jaguar (ROM) (Aftermarket)",
+    "version": "20261112-031251",
+    "author": "1988reload, Arctic Circle System, baldjared, BigFred, BitLooter, EggmanPEI, Gefflon, halftheisland, Hiccup, NovaAurora, omonim2007, Psychofox11, rarenight, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Jaguar (ROM) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-031251",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Jaguar/ROM/Aftermarket",
+    "target": "Consoles/Atari/Jaguar/ROM/Aftermarket/Atari - Atari Jaguar (ROM) (Aftermarket) (20261112-031251).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Lynx (BLL) (Aftermarket) (20261111-013953).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "30",
+    "name": "Atari - Atari Lynx (BLL) (Aftermarket)",
+    "description": "Atari - Atari Lynx (BLL) (Aftermarket)",
+    "version": "20261111-013953",
+    "author": "Arctic Circle System, BigFred, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, kazumi213, nnssxx, norkmetnoil577, NovaAurora, omonim2007, Psychofox11, psykopat, rarenight, relax, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Lynx (BLL) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261111-013953",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Lynx/BLL/Aftermarket",
+    "target": "Consoles/Atari/Lynx/BLL/Aftermarket/Atari - Atari Lynx (BLL) (Aftermarket) (20261111-013953).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Lynx (LNX) (Aftermarket) (20261111-013953).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "30",
+    "name": "Atari - Atari Lynx (LNX) (Aftermarket)",
+    "description": "Atari - Atari Lynx (LNX) (Aftermarket)",
+    "version": "20261111-013953",
+    "author": "Arctic Circle System, BigFred, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, kazumi213, nnssxx, norkmetnoil577, NovaAurora, omonim2007, Psychofox11, psykopat, rarenight, relax, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Lynx (LNX) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261111-013953",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Lynx/LNX/Aftermarket",
+    "target": "Consoles/Atari/Lynx/LNX/Aftermarket/Atari - Atari Lynx (LNX) (Aftermarket) (20261111-013953).dat"
+   }
+  },
+  {
+   "file": "Atari - Atari Lynx (LYX) (Aftermarket) (20261111-013953).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "30",
+    "name": "Atari - Atari Lynx (LYX) (Aftermarket)",
+    "description": "Atari - Atari Lynx (LYX) (Aftermarket)",
+    "version": "20261111-013953",
+    "author": "Arctic Circle System, BigFred, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, kazumi213, nnssxx, norkmetnoil577, NovaAurora, omonim2007, Psychofox11, psykopat, rarenight, relax, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Atari - Atari Lynx (LYX) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261111-013953",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/Lynx/LYX/Aftermarket",
+    "target": "Consoles/Atari/Lynx/LYX/Aftermarket/Atari - Atari Lynx (LYX) (Aftermarket) (20261111-013953).dat"
+   }
+  },
+  {
+   "file": "Bandai - WonderSwan Color (Aftermarket) (20261107-104737).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "51",
+    "name": "Bandai - WonderSwan Color (Aftermarket)",
+    "description": "Bandai - WonderSwan Color (Aftermarket)",
+    "version": "20261107-104737",
+    "author": "1988reload, Arctic Circle System, C. V. Reynolds, Gefflon, Goratrix, Hiccup, nnssxx, omonim2007, PPLToast, rarenight, relax, sCZther, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Bandai - WonderSwan Color (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261107-104737",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Bandai/WonderSwan Color/Aftermarket",
+    "target": "Consoles/Bandai/WonderSwan Color/Aftermarket/Bandai - WonderSwan Color (Aftermarket) (20261107-104737).dat"
+   }
+  },
+  {
+   "file": "Coleco - ColecoVision (Aftermarket) (20261026-214148).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "3",
+    "name": "Coleco - ColecoVision (Aftermarket)",
+    "description": "Coleco - ColecoVision (Aftermarket)",
+    "version": "20261026-214148",
+    "author": "1988reload, Arctic Circle System, Aringon, C. V. Reynolds, Gefflon, Hiccup, kazumi213, omonim2007, Psychofox11, psykopat, rarenight, relax, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Coleco - ColecoVision (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261026-214148",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Coleco/ColecoVision/Aftermarket",
+    "target": "Consoles/Coleco/ColecoVision/Aftermarket/Coleco - ColecoVision (Aftermarket) (20261026-214148).dat"
+   }
+  },
+  {
+   "file": "Commodore - Commodore 64 (Aftermarket) (20261115-064949).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "42",
+    "name": "Commodore - Commodore 64 (Aftermarket)",
+    "description": "Commodore - Commodore 64 (Aftermarket)",
+    "version": "20261115-064949",
+    "author": "1988reload, baldjared, C. V. Reynolds, Hiccup, nnssxx, Psychofox11, psykopat, rarenight, smesgr, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Commodore - Commodore 64 (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261115-064949",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Commodore 64/Aftermarket",
+    "target": "Computer/Commodore/Commodore 64/Aftermarket/Commodore - Commodore 64 (Aftermarket) (20261115-064949).dat"
+   }
+  },
+  {
+   "file": "Commodore - Commodore 64 (Headerless) (Aftermarket) (20261115-064949).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "42",
+    "name": "Commodore - Commodore 64 (Headerless) (Aftermarket)",
+    "description": "Commodore - Commodore 64 (Headerless) (Aftermarket)",
+    "version": "20261115-064949",
+    "author": "1988reload, baldjared, C. V. Reynolds, Hiccup, nnssxx, Psychofox11, psykopat, rarenight, smesgr, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Commodore - Commodore 64 (Headerless) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261115-064949",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Commodore 64/Headerless/Aftermarket",
+    "target": "Computer/Commodore/Commodore 64/Headerless/Aftermarket/Commodore - Commodore 64 (Headerless) (Aftermarket) (20261115-064949).dat"
+   }
+  },
+  {
+   "file": "Commodore - Commodore 64 (Tapes) (Aftermarket) (20261128-111627).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "44",
+    "name": "Commodore - Commodore 64 (Tapes) (Aftermarket)",
+    "description": "Commodore - Commodore 64 (Tapes) (Aftermarket)",
+    "version": "20261128-111627",
+    "author": "1988reload, C. V. Reynolds, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Commodore - Commodore 64 (Tapes) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261128-111627",
+   "version": null,
+   "expected": {
+    "path": "Computer/Commodore/Commodore 64/Tapes/Aftermarket",
+    "target": "Computer/Commodore/Commodore 64/Tapes/Aftermarket/Commodore - Commodore 64 (Tapes) (Aftermarket) (20261128-111627).dat"
+   }
+  },
+  {
+   "file": "GCE - Vectrex (Aftermarket) (20260525-000205).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "7",
+    "name": "GCE - Vectrex (Aftermarket)",
+    "description": "GCE - Vectrex (Aftermarket)",
+    "version": "20260525-000205",
+    "author": "1988reload, Arctic Circle System, C. V. Reynolds, Gefflon, Hiccup, kazumi213, Money_114, nnssxx, Psychofox11, psykopat, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "GCE - Vectrex (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260525-000205",
+   "version": null,
+   "expected": {
+    "path": "Consoles/GCE/Vectrex/Aftermarket",
+    "target": "Consoles/GCE/Vectrex/Aftermarket/GCE - Vectrex (Aftermarket) (20260525-000205).dat"
+   }
+  },
+  {
+   "file": "Mattel - Intellivision (Aftermarket) (20261118-173655).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "105",
+    "name": "Mattel - Intellivision (Aftermarket)",
+    "description": "Mattel - Intellivision (Aftermarket)",
+    "version": "20261118-173655",
+    "author": "1988reload, Aringon, C. V. Reynolds, Flashfire42, Gefflon, Hiccup, nnssxx, omonim2007, Psychofox11, psykopat, rarenight, RetroUprising, ShiroeNL, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Mattel - Intellivision (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261118-173655",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Mattel/Intellivision/Aftermarket",
+    "target": "Consoles/Mattel/Intellivision/Aftermarket/Mattel - Intellivision (Aftermarket) (20261118-173655).dat"
+   }
+  },
+  {
+   "file": "Microsoft - MSX (Aftermarket) (20261107-104733).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "10",
+    "name": "Microsoft - MSX (Aftermarket)",
+    "description": "Microsoft - MSX (Aftermarket)",
+    "version": "20261107-104733",
+    "author": "1988reload, C. V. Reynolds, gigadeath, Hiccup, MeguCocoa, Money_114, nnssxx, number, omonim2007, Powerpuff, psykopat, rarenight, relax, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Microsoft - MSX (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261107-104733",
+   "version": null,
+   "expected": {
+    "path": "Computer/Microsoft/MSX/Aftermarket",
+    "target": "Computer/Microsoft/MSX/Aftermarket/Microsoft - MSX (Aftermarket) (20261107-104733).dat"
+   }
+  },
+  {
+   "file": "Microsoft - MSX2 (Aftermarket) (20261122-042725).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "11",
+    "name": "Microsoft - MSX2 (Aftermarket)",
+    "description": "Microsoft - MSX2 (Aftermarket)",
+    "version": "20261122-042725",
+    "author": "1988reload, C. V. Reynolds, Gefflon, gigadeath, MeguCocoa, number, Powerpuff, rarenight, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Microsoft - MSX2 (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261122-042725",
+   "version": null,
+   "expected": {
+    "path": "Computer/Microsoft/MSX2/Aftermarket",
+    "target": "Computer/Microsoft/MSX2/Aftermarket/Microsoft - MSX2 (Aftermarket) (20261122-042725).dat"
+   }
+  },
+  {
+   "file": "NEC - PC Engine - TurboGrafx-16 (Aftermarket) (20261121-040955).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "12",
+    "name": "NEC - PC Engine - TurboGrafx-16 (Aftermarket)",
+    "description": "NEC - PC Engine - TurboGrafx-16 (Aftermarket)",
+    "version": "20261121-040955",
+    "author": "1988reload, Arctic Circle System, bikerspade, C. V. Reynolds, fuzzball, Gefflon, Hiccup, kazumi213, Lesserkuma, MeguCocoa, Money_114, nnssxx, norkmetnoil577, NovaAurora, omonim2007, Psychofox11, psykopat, rarenight, relax, Rifu, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "NEC - PC Engine - TurboGrafx-16 (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261121-040955",
+   "version": null,
+   "expected": {
+    "path": "Consoles/NEC/PC Engine - TurboGrafx 16/Aftermarket",
+    "target": "Consoles/NEC/PC Engine - TurboGrafx 16/Aftermarket/NEC - PC Engine - TurboGrafx-16 (Aftermarket) (20261121-040955).dat"
+   }
+  },
+  {
+   "file": "NEC - PC Engine SuperGrafx (Aftermarket) (20250913-112105).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "13",
+    "name": "NEC - PC Engine SuperGrafx (Aftermarket)",
+    "description": "NEC - PC Engine SuperGrafx (Aftermarket)",
+    "version": "20250913-112105",
+    "author": "bikerspade, Hiccup, kazumi213, omonim2007, psykopat, rarenight, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "NEC - PC Engine SuperGrafx (Aftermarket)",
+   "seed": "nointro",
+   "date": "20250913-112105",
+   "version": null,
+   "expected": {
+    "path": "Consoles/NEC/PC Engine SuperGrafx/Aftermarket",
+    "target": "Consoles/NEC/PC Engine SuperGrafx/Aftermarket/NEC - PC Engine SuperGrafx (Aftermarket) (20250913-112105).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Family Computer Disk System (FDS) (Aftermarket) (20261107-104735).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "31",
+    "name": "Nintendo - Family Computer Disk System (FDS) (Aftermarket)",
+    "description": "Nintendo - Family Computer Disk System (FDS) (Aftermarket)",
+    "version": "20261107-104735",
+    "author": "Arctic Circle System, BigFred, bikerspade, Blank, C. V. Reynolds, chillerecke, dead_screem, Flashfire42, fuzzball, Gefflon, Hiccup, kazumi213, MeguCocoa, nnssxx, omonim2007, rarenight, relax, RetroUprising, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Family Computer Disk System (FDS) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261107-104735",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Family Computer Disk System/FDS/Aftermarket",
+    "target": "Consoles/Nintendo/Family Computer Disk System/FDS/Aftermarket/Nintendo - Family Computer Disk System (FDS) (Aftermarket) (20261107-104735).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Family Computer Disk System (QD) (Aftermarket) (20261107-104735).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "31",
+    "name": "Nintendo - Family Computer Disk System (QD) (Aftermarket)",
+    "description": "Nintendo - Family Computer Disk System (QD) (Aftermarket)",
+    "version": "20261107-104735",
+    "author": "Arctic Circle System, BigFred, bikerspade, Blank, C. V. Reynolds, chillerecke, dead_screem, Flashfire42, fuzzball, Gefflon, Hiccup, kazumi213, MeguCocoa, nnssxx, omonim2007, rarenight, relax, RetroUprising, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Family Computer Disk System (QD) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261107-104735",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Family Computer Disk System/QD/Aftermarket",
+    "target": "Consoles/Nintendo/Family Computer Disk System/QD/Aftermarket/Nintendo - Family Computer Disk System (QD) (Aftermarket) (20261107-104735).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy (Aftermarket) (20261217-070718).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "46",
+    "name": "Nintendo - Game Boy (Aftermarket)",
+    "description": "Nintendo - Game Boy (Aftermarket)",
+    "version": "20261217-070718",
+    "author": "1988reload, aci68, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, ElBarto, foxe, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, InternalLoss, Jack, jimmsu, Just001Kim, kazumi213, leekindo, Lesserkuma, Madeline, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, rpg2813, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, togemet2, UnlockerPT, xNo, xprism, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Game Boy (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261217-070718",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy/Aftermarket",
+    "target": "Consoles/Nintendo/Game Boy/Aftermarket/Nintendo - Game Boy (Aftermarket) (20261217-070718).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy Advance (Aftermarket) (20261219-014757).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "23",
+    "name": "Nintendo - Game Boy Advance (Aftermarket)",
+    "description": "Nintendo - Game Boy Advance (Aftermarket)",
+    "version": "20261219-014757",
+    "author": "1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Game Boy Advance (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261219-014757",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy Advance/Aftermarket",
+    "target": "Consoles/Nintendo/Game Boy Advance/Aftermarket/Nintendo - Game Boy Advance (Aftermarket) (20261219-014757).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy Advance (Video) (Aftermarket) (20261109-015220).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "297",
+    "name": "Nintendo - Game Boy Advance (Video) (Aftermarket)",
+    "description": "Nintendo - Game Boy Advance (Video) (Aftermarket)",
+    "version": "20261109-015220",
+    "author": "BigFred, C. V. Reynolds, DeadSkullzJr, Gefflon, Hiccup, kazumi213, omonim2007, Psychofox11, psykopat, relax, ShiroeNL, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Game Boy Advance (Video) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261109-015220",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Nintendo/Game Boy Advance/Video/Aftermarket",
+    "target": "Other/Video/Nintendo/Game Boy Advance/Video/Aftermarket/Nintendo - Game Boy Advance (Video) (Aftermarket) (20261109-015220).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy Advance (e-Reader) (Aftermarket) (20260920-151102).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "41",
+    "name": "Nintendo - Game Boy Advance (e-Reader) (Aftermarket)",
+    "description": "Nintendo - Game Boy Advance (e-Reader) (Aftermarket)",
+    "version": "20260920-151102",
+    "author": "Arctic Circle System, Aringon, C. V. Reynolds, Gefflon, Hiccup, MeguCocoa, Psychofox11, rarenight, relax, root, sCZther, xprism, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Game Boy Advance (e-Reader) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260920-151102",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy Advance/e-Reader/Aftermarket",
+    "target": "Consoles/Nintendo/Game Boy Advance/e-Reader/Aftermarket/Nintendo - Game Boy Advance (e-Reader) (Aftermarket) (20260920-151102).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Game Boy Color (Aftermarket) (20261220-215920).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "47",
+    "name": "Nintendo - Game Boy Color (Aftermarket)",
+    "description": "Nintendo - Game Boy Color (Aftermarket)",
+    "version": "20261220-215920",
+    "author": "1988reload, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, ChuckD, coraz, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, Flashfire42, foxe, fuzzball, Gefflon, Goratrix, gordonj, Hiccup, hking0036, InternalLoss, Jack, Just001Kim, kaos, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, Tauwasser, togemet2, UnlockerPT, Whovian9369, xprism, xuom2, zg",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Game Boy Color (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261220-215920",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy Color/Aftermarket",
+    "target": "Consoles/Nintendo/Game Boy Color/Aftermarket/Nintendo - Game Boy Color (Aftermarket) (20261220-215920).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Nintendo 64 (BigEndian) (Aftermarket) (20261112-143258).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "24",
+    "name": "Nintendo - Nintendo 64 (BigEndian) (Aftermarket)",
+    "description": "Nintendo - Nintendo 64 (BigEndian) (Aftermarket)",
+    "version": "20261112-143258",
+    "author": "1988reload, aci68, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, Blank, buckwheat, C. V. Reynolds, chillerecke, DeriLoko3, EggmanPEI, einstein95, ElBarto, FakeShemp, Gefflon, Hiccup, jimmsu, Just001Kim, kazumi213, LNRC, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, scorp256, sCZther, ShiroeNL, smesgr, SonGoku, Special T, TeamEurope, togemet2, UnlockerPT, xprism, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Nintendo 64 (BigEndian) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-143258",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo 64/BigEndian/Aftermarket",
+    "target": "Consoles/Nintendo/Nintendo 64/BigEndian/Aftermarket/Nintendo - Nintendo 64 (BigEndian) (Aftermarket) (20261112-143258).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Nintendo 64 (ByteSwapped) (Aftermarket) (20261112-143258).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "24",
+    "name": "Nintendo - Nintendo 64 (ByteSwapped) (Aftermarket)",
+    "description": "Nintendo - Nintendo 64 (ByteSwapped) (Aftermarket)",
+    "version": "20261112-143258",
+    "author": "1988reload, aci68, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, Blank, buckwheat, C. V. Reynolds, chillerecke, DeriLoko3, EggmanPEI, einstein95, ElBarto, FakeShemp, Gefflon, Hiccup, jimmsu, Just001Kim, kazumi213, LNRC, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, scorp256, sCZther, ShiroeNL, smesgr, SonGoku, Special T, TeamEurope, togemet2, UnlockerPT, xprism, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Nintendo 64 (ByteSwapped) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261112-143258",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo 64/ByteSwapped/Aftermarket",
+    "target": "Consoles/Nintendo/Nintendo 64/ByteSwapped/Aftermarket/Nintendo - Nintendo 64 (ByteSwapped) (Aftermarket) (20261112-143258).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Nintendo DS (Decrypted) (Aftermarket) (20261220-220637).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "28",
+    "name": "Nintendo - Nintendo DS (Decrypted) (Aftermarket)",
+    "description": "Nintendo - Nintendo DS (Decrypted) (Aftermarket)",
+    "version": "20261220-220637",
+    "author": "1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Nintendo DS (Decrypted) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261220-220637",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo DS/Decrypted/Aftermarket",
+    "target": "Consoles/Nintendo/Nintendo DS/Decrypted/Aftermarket/Nintendo - Nintendo DS (Decrypted) (Aftermarket) (20261220-220637).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Nintendo DS (Encrypted) (Aftermarket) (20261220-220637).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "28",
+    "name": "Nintendo - Nintendo DS (Encrypted) (Aftermarket)",
+    "description": "Nintendo - Nintendo DS (Encrypted) (Aftermarket)",
+    "version": "20261220-220637",
+    "author": "1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Nintendo DS (Encrypted) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261220-220637",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo DS/Encrypted/Aftermarket",
+    "target": "Consoles/Nintendo/Nintendo DS/Encrypted/Aftermarket/Nintendo - Nintendo DS (Encrypted) (Aftermarket) (20261220-220637).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Nintendo Entertainment System (Headered) (Aftermarket) (20261219-083511).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "45",
+    "name": "Nintendo - Nintendo Entertainment System (Headered) (Aftermarket)",
+    "description": "Nintendo - Nintendo Entertainment System (Headered) (Aftermarket)",
+    "version": "20261219-083511",
+    "author": "1988reload, aci68, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, Blank, BlueMoon, buckwheat, Bumpfi, C. V. Reynolds, chillerecke, DeadSkullzJr, DeriLoko3, EggmanPEI, einstein95, fuzzball, Gefflon, Goratrix, Hiccup, Jack, jimmsu, Just001Kim, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, sCZther, ShiroeNL, smesgr, SonGoku, Special T, Tauwasser, ToeKnee, togemet2, UnlockerPT, Vigi, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Nintendo Entertainment System (Headered) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261219-083511",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo Entertainment System/Headered/Aftermarket",
+    "target": "Consoles/Nintendo/Nintendo Entertainment System/Headered/Aftermarket/Nintendo - Nintendo Entertainment System (Headered) (Aftermarket) (20261219-083511).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Nintendo Entertainment System (Headerless) (Aftermarket) (20261219-083511).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "45",
+    "name": "Nintendo - Nintendo Entertainment System (Headerless) (Aftermarket)",
+    "description": "Nintendo - Nintendo Entertainment System (Headerless) (Aftermarket)",
+    "version": "20261219-083511",
+    "author": "1988reload, aci68, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, Blank, BlueMoon, buckwheat, Bumpfi, C. V. Reynolds, chillerecke, DeadSkullzJr, DeriLoko3, EggmanPEI, einstein95, fuzzball, Gefflon, Goratrix, Hiccup, Jack, jimmsu, Just001Kim, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, sCZther, ShiroeNL, smesgr, SonGoku, Special T, Tauwasser, ToeKnee, togemet2, UnlockerPT, Vigi, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Nintendo Entertainment System (Headerless) (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261219-083511",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo Entertainment System/Headerless/Aftermarket",
+    "target": "Consoles/Nintendo/Nintendo Entertainment System/Headerless/Aftermarket/Nintendo - Nintendo Entertainment System (Headerless) (Aftermarket) (20261219-083511).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Pokemon Mini (Aftermarket) (20261107-104733).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "14",
+    "name": "Nintendo - Pokemon Mini (Aftermarket)",
+    "description": "Nintendo - Pokemon Mini (Aftermarket)",
+    "version": "20261107-104733",
+    "author": "1988reload, Arctic Circle System, Flashfire42, psykopat, rarenight, relax, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Pokemon Mini (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261107-104733",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Pokemon Mini/Aftermarket",
+    "target": "Consoles/Nintendo/Pokemon Mini/Aftermarket/Nintendo - Pokemon Mini (Aftermarket) (20261107-104733).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Satellaview (Aftermarket) (20261213-031832).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "77",
+    "name": "Nintendo - Satellaview (Aftermarket)",
+    "description": "Nintendo - Satellaview (Aftermarket)",
+    "version": "20261213-031832",
+    "author": "1988reload, Arctic Circle System, BigFred, Blank, C. V. Reynolds, dead_screem, Gefflon, Hiccup, kazumi213, leekindo, Money_114, NovaAurora, omonim2007, rarenight, relax, Rifu, SonGoku, Tauwasser, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Satellaview (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261213-031832",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Satellaview/Aftermarket",
+    "target": "Consoles/Nintendo/Satellaview/Aftermarket/Nintendo - Satellaview (Aftermarket) (20261213-031832).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Super Nintendo Entertainment System (Aftermarket) (20261219-194819).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "49",
+    "name": "Nintendo - Super Nintendo Entertainment System (Aftermarket)",
+    "description": "Nintendo - Super Nintendo Entertainment System (Aftermarket)",
+    "version": "20261219-194819",
+    "author": "1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Super Nintendo Entertainment System (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261219-194819",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Super Nintendo Entertainment System/Aftermarket",
+    "target": "Consoles/Nintendo/Super Nintendo Entertainment System/Aftermarket/Nintendo - Super Nintendo Entertainment System (Aftermarket) (20261219-194819).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Virtual Boy (Aftermarket) (20260804-192036).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "15",
+    "name": "Nintendo - Virtual Boy (Aftermarket)",
+    "description": "Nintendo - Virtual Boy (Aftermarket)",
+    "version": "20260804-192036",
+    "author": "Arctic Circle System, BigFred, bikerspade, BitLooter, C. V. Reynolds, DarkMatterCore, Flashfire42, Gefflon, Hiccup, NESBrew12, NovaAurora, omonim2007, psykopat, rarenight, relax, Rifu, ShiroeNL, SonGoku, Tauwasser, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Nintendo - Virtual Boy (Aftermarket)",
+   "seed": "nointro",
+   "date": "20260804-192036",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Virtual Boy/Aftermarket",
+    "target": "Consoles/Nintendo/Virtual Boy/Aftermarket/Nintendo - Virtual Boy (Aftermarket) (20260804-192036).dat"
+   }
+  },
+  {
+   "file": "Sega - 32X (Aftermarket) (20261010-152927).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "17",
+    "name": "Sega - 32X (Aftermarket)",
+    "description": "Sega - 32X (Aftermarket)",
+    "version": "20261010-152927",
+    "author": "1988reload, bikerspade, BitLooter, ElBarto, FakeShemp, Gefflon, gigadeath, Hiccup, norkmetnoil577, omonim2007, psykopat, relax, Seventy7, SonGoku, Special T, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Sega - 32X (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261010-152927",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/32X/Aftermarket",
+    "target": "Consoles/Sega/32X/Aftermarket/Sega - 32X (Aftermarket) (20261010-152927).dat"
+   }
+  },
+  {
+   "file": "Sega - Game Gear (Aftermarket) (20261201-111354).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "25",
+    "name": "Sega - Game Gear (Aftermarket)",
+    "description": "Sega - Game Gear (Aftermarket)",
+    "version": "20261201-111354",
+    "author": "1988reload, Arctic Circle System, Aringon, BigFred, BitLooter, BlueMoon, C. V. Reynolds, fuzzball, Gefflon, Hiccup, jimmsu, kazumi213, nnssxx, omonim2007, Powerpuff, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, TeamEurope, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Sega - Game Gear (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261201-111354",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Game Gear/Aftermarket",
+    "target": "Consoles/Sega/Game Gear/Aftermarket/Sega - Game Gear (Aftermarket) (20261201-111354).dat"
+   }
+  },
+  {
+   "file": "Sega - Master System - Mark III (Aftermarket) (20261121-041132).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "26",
+    "name": "Sega - Master System - Mark III (Aftermarket)",
+    "description": "Sega - Master System - Mark III (Aftermarket)",
+    "version": "20261121-041132",
+    "author": "1988reload, Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, ChuckD, fuzzball, Gefflon, gigadeath, Goratrix, Hiccup, kazumi213, nnssxx, NovaAurora, omonim2007, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, TeamEurope, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Sega - Master System - Mark III (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261121-041132",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Master System - Mark III/Aftermarket",
+    "target": "Consoles/Sega/Master System - Mark III/Aftermarket/Sega - Master System - Mark III (Aftermarket) (20261121-041132).dat"
+   }
+  },
+  {
+   "file": "Sega - Mega Drive - Genesis (Aftermarket) (20261211-235427).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "32",
+    "name": "Sega - Mega Drive - Genesis (Aftermarket)",
+    "description": "Sega - Mega Drive - Genesis (Aftermarket)",
+    "version": "20261211-235427",
+    "author": "1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Sega - Mega Drive - Genesis (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261211-235427",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Mega Drive - Genesis/Aftermarket",
+    "target": "Consoles/Sega/Mega Drive - Genesis/Aftermarket/Sega - Mega Drive - Genesis (Aftermarket) (20261211-235427).dat"
+   }
+  },
+  {
+   "file": "Sega - SG-1000 - SC-3000 (Aftermarket) (20231205-110448).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "19",
+    "name": "Sega - SG-1000 - SC-3000 (Aftermarket)",
+    "description": "Sega - SG-1000 - SC-3000 (Aftermarket)",
+    "version": "20231205-110448",
+    "author": "BigFred, C. V. Reynolds, omonim2007, rarenight, relax, RetroUprising, SonGoku, TeamEurope, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Sega - SG-1000 - SC-3000 (Aftermarket)",
+   "seed": "nointro",
+   "date": "20231205-110448",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/SG-1000 - SC-3000/Aftermarket",
+    "target": "Consoles/Sega/SG-1000 - SC-3000/Aftermarket/Sega - SG-1000 - SC-3000 (Aftermarket) (20231205-110448).dat"
+   }
+  },
+  {
+   "file": "Watara - Supervision (Aftermarket) (20261211-011834).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "22",
+    "name": "Watara - Supervision (Aftermarket)",
+    "description": "Watara - Supervision (Aftermarket)",
+    "version": "20261211-011834",
+    "author": "Flashfire42, Hiccup, Psychofox11, psykopat, relax, Schrodinger, SonGoku, TeamEurope, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Watara - Supervision (Aftermarket)",
+   "seed": "nointro",
+   "date": "20261211-011834",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Watara/Supervision/Aftermarket",
+    "target": "Consoles/Watara/Supervision/Aftermarket/Watara - Supervision (Aftermarket) (20261211-011834).dat"
+   }
+  },
+  {
+   "file": "Welback - Mega Duck (Aftermarket) (20240623-225207).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "240",
+    "name": "Welback - Mega Duck (Aftermarket)",
+    "description": "Welback - Mega Duck (Aftermarket)",
+    "version": "20240623-225207",
+    "author": "rarenight, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Welback - Mega Duck (Aftermarket)",
+   "seed": "nointro",
+   "date": "20240623-225207",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Welback/Mega Duck/Aftermarket",
+    "target": "Consoles/Welback/Mega Duck/Aftermarket/Welback - Mega Duck (Aftermarket) (20240623-225207).dat"
+   }
+  }
+ ]
+}
