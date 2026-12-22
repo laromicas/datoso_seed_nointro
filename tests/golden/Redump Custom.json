@@ -1,0 +1,203 @@
+{
+ "source": "Redump Custom",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Audio CD - Spillover Tracks - Datfile (103) (2024-05-01 05-24-00).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Audio CD - Spillover Tracks",
+    "description": "Audio CD - Spillover Tracks (103) (2024-05-01 05-24-00)",
+    "version": "2024-05-01 05-24-00",
+    "date": "2024-05-01 05-24-00",
+    "author": "redump.org",
+    "homepage": "redump.org",
+    "url": "http://redump.org/"
+   },
+   "name": "Audio CD - Spillover Tracks",
+   "seed": "nointro",
+   "date": "2024-05-01 05-24-00",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Audio CD/Audio CD/Spillover Tracks",
+    "target": "Other/Audio/Audio CD/Audio CD/Spillover Tracks/Audio CD - Spillover Tracks - Datfile (103) (2024-05-01 05-24-00).dat"
+   }
+  },
+  {
+   "file": "Nintendo - GameCube - NKit CISO [lossless] (2022) (2026-11-14 21-50-17).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Nintendo - GameCube - NKit CISO [lossless]",
+    "description": "Nintendo - GameCube - NKit CISO [lossless] (2022) (2026-11-14 21-50-17)",
+    "version": "2026-11-14 21-50-17",
+    "date": "2026-11-14 21-50-17",
+    "homepage": "redump.info",
+    "url": "https://redump.info/",
+    "comment": "Redump.org ISOs converted to lossless CISO using NKit 2.x",
+    "clrmamepro": {
+     "@forcepacking": "unzip"
+    }
+   },
+   "name": "Nintendo - GameCube - NKit CISO [lossless]",
+   "seed": "nointro",
+   "date": "2026-11-14 21-50-17",
+   "version": null,
+   "expected": {
+    "path": "Nintendo/GameCube - NKit CISO [lossless]/2022/2026-11-14 21-50-17",
+    "target": "Nintendo/GameCube - NKit CISO [lossless]/2022/2026-11-14 21-50-17/Nintendo - GameCube - NKit CISO [lossless] (2022) (2026-11-14 21-50-17).dat"
+   }
+  },
+  {
+   "file": "Nintendo - GameCube - NKit ISO (2022) (2026-11-14 21-50-17).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Nintendo - GameCube - NKit ISO",
+    "description": "Nintendo - GameCube - NKit ISO (2022) (2026-11-14 21-50-17)",
+    "version": "2026-11-14 21-50-17",
+    "date": "2026-11-14 21-50-17",
+    "homepage": "redump.info",
+    "url": "https://redump.info/",
+    "comment": "Redump.org ISOs converted to NKit ISO using NKit 1.4"
+   },
+   "name": "Nintendo - GameCube - NKit ISO",
+   "seed": "nointro",
+   "date": "2026-11-14 21-50-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/GameCube/NKit ISO",
+    "target": "Consoles/Nintendo/GameCube/NKit ISO/Nintendo - GameCube - NKit ISO (2022) (2026-11-14 21-50-17).dat"
+   }
+  },
+  {
+   "file": "Nintendo - GameCube - NKit RVZ [zstd-19-128k] (2022) (2026-11-14 21-50-17).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Nintendo - GameCube - NKit RVZ [zstd-19-128k]",
+    "description": "Nintendo - GameCube - NKit RVZ [zstd-19-128k] (2022) (2026-11-14 21-50-17)",
+    "version": "2026-11-14 21-50-17",
+    "date": "2026-11-14 21-50-17",
+    "homepage": "redump.info",
+    "url": "https://redump.info/",
+    "comment": "Redump.org ISOs converted to RVZ using NKit 2.x with zstd:19:128k settings",
+    "clrmamepro": {
+     "@forcepacking": "unzip"
+    }
+   },
+   "name": "Nintendo - GameCube - NKit RVZ [zstd-19-128k]",
+   "seed": "nointro",
+   "date": "2026-11-14 21-50-17",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/GameCube/NKit RVZ",
+    "target": "Consoles/Nintendo/GameCube/NKit RVZ/Nintendo - GameCube - NKit RVZ [zstd-19-128k] (2022) (2026-11-14 21-50-17).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Wii - NKit RVZ [zstd-19-128k] (3782) (2026-11-14 21-05-33).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Nintendo - Wii - NKit RVZ [zstd-19-128k]",
+    "description": "Nintendo - Wii - NKit RVZ [zstd-19-128k] (3782) (2026-11-14 21-05-33)",
+    "version": "2026-11-14 21-05-33",
+    "date": "2026-11-14 21-05-33",
+    "homepage": "redump.info",
+    "url": "https://redump.info/",
+    "comment": "Redump.org ISOs converted to RVZ using NKit 2.x with zstd:19:128k settings",
+    "clrmamepro": {
+     "@forcepacking": "unzip"
+    }
+   },
+   "name": "Nintendo - Wii - NKit RVZ [zstd-19-128k]",
+   "seed": "nointro",
+   "date": "2026-11-14 21-05-33",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/NKit RVZ",
+    "target": "Consoles/Nintendo/Wii/NKit RVZ/Nintendo - Wii - NKit RVZ [zstd-19-128k] (3782) (2026-11-14 21-05-33).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Wii - NKit WBFS [lossless] (3782) (2026-11-14 21-05-34).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Nintendo - Wii - NKit WBFS [lossless]",
+    "description": "Nintendo - Wii - NKit WBFS [lossless] (3782) (2026-11-14 21-05-34)",
+    "version": "2026-11-14 21-05-34",
+    "date": "2026-11-14 21-05-34",
+    "homepage": "redump.info",
+    "url": "https://redump.info/",
+    "comment": "Redump.org ISOs converted to lossless WBFS using NKit 2.x",
+    "clrmamepro": {
+     "@forcepacking": "unzip"
+    }
+   },
+   "name": "Nintendo - Wii - NKit WBFS [lossless]",
+   "seed": "nointro",
+   "date": "2026-11-14 21-05-34",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/NKit WBFS [lossless]",
+    "target": "Consoles/Nintendo/Wii/NKit WBFS [lossless]/Nintendo - Wii - NKit WBFS [lossless] (3782) (2026-11-14 21-05-34).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Wii U - WUX (542) (2026-11-14 21-02-57).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "name": "Nintendo - Wii U - WUX",
+    "description": "Nintendo - Wii U - WUX (542) (2026-11-14 21-02-57)",
+    "version": "2026-11-14 21-02-57",
+    "date": "2026-11-14 21-02-57",
+    "homepage": "redump.info",
+    "url": "https://redump.info/",
+    "comment": "Redump.org ISOs converted to WUX",
+    "clrmamepro": {
+     "@forcepacking": "unzip"
+    }
+   },
+   "name": "Nintendo - Wii U - WUX",
+   "seed": "nointro",
+   "date": "2026-11-14 21-02-57",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii U/WUX",
+    "target": "Consoles/Nintendo/Wii U/WUX/Nintendo - Wii U - WUX (542) (2026-11-14 21-02-57).dat"
+   }
+  }
+ ]
+}

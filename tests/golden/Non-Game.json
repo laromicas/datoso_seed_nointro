@@ -1,0 +1,116 @@
+{
+ "source": "Non-Game",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "CD-ROM (20261205-074600).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "379",
+    "name": "CD-ROM",
+    "description": "CD-ROM",
+    "subset": "Non-Game",
+    "version": "20261205-074600",
+    "author": "1988reload, Aringon, bikerspade, Deterous, HeroponRIkiBestest, Hiccup, Intothisworld, MrPepka, NovaAurora, SonGoku, UnlockerPT, xuom2, Ytorm",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "CD-ROM",
+   "seed": "nointro",
+   "date": "20261205-074600",
+   "version": null,
+   "expected": {
+    "path": "CD-ROM",
+    "target": "CD-ROM/CD-ROM (20261205-074600).dat"
+   }
+  },
+  {
+   "file": "DVD-ROM (20260827-115826).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "376",
+    "name": "DVD-ROM",
+    "description": "DVD-ROM",
+    "subset": "Non-Game",
+    "version": "20260827-115826",
+    "author": "Aringon, bikerspade, Hiccup, Intothisworld, MrPepka, NovaAurora, rarenight, SonGoku, Ytorm",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "DVD-ROM",
+   "seed": "nointro",
+   "date": "20260827-115826",
+   "version": null,
+   "expected": {
+    "path": "DVD-ROM",
+    "target": "DVD-ROM/DVD-ROM (20260827-115826).dat"
+   }
+  },
+  {
+   "file": "MP3 CD (20250102-124155).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "321",
+    "name": "MP3 CD",
+    "description": "MP3 CD",
+    "subset": "Non-Game",
+    "version": "20250102-124155",
+    "author": "Intothisworld, MrPepka, SonGoku",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "MP3 CD",
+   "seed": "nointro",
+   "date": "20250102-124155",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/MP3 CD",
+    "target": "Other/Audio/MP3 CD/MP3 CD (20250102-124155).dat"
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "Source Code/Aftermarket",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Source Code - Atari - Atari 2600 (Aftermarket) (20240806-224451).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "255",
+    "name": "Source Code - Atari - Atari 2600 (Aftermarket)",
+    "description": "Source Code - Atari - Atari 2600 (Aftermarket)",
+    "subset": "Source Code",
+    "version": "20240806-224451",
+    "author": "Arctic Circle System, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Source Code - Atari - Atari 2600 (Aftermarket)",
+   "seed": "nointro",
+   "date": "20240806-224451",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Atari/2600/Aftermarket",
+    "target": "Other/Source Code/Atari/2600/Aftermarket/Source Code - Atari - Atari 2600 (Aftermarket) (20240806-224451).dat"
+   }
+  }
+ ]
+}

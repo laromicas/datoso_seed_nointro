@@ -1,0 +1,730 @@
+{
+ "source": "Unofficial",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Unofficial - Microsoft - Xbox 360 (Title Updates) (20261117-050445).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "61",
+    "name": "Unofficial - Microsoft - Xbox 360 (Title Updates)",
+    "description": "Unofficial - Microsoft - Xbox 360 (Title Updates)",
+    "subset": "Unofficial",
+    "version": "20261117-050445",
+    "author": "1988reload, Hiccup, UnlockerPT, Vigi, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Microsoft - Xbox 360 (Title Updates)",
+   "seed": "nointro",
+   "date": "20261117-050445",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Microsoft/Xbox 360/Title Updates",
+    "target": "Consoles/Microsoft/Xbox 360/Title Updates/Unofficial - Microsoft - Xbox 360 (Title Updates) (20261117-050445).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Decrypted) (20260901-073208).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "136",
+    "name": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Decrypted)",
+    "description": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Decrypted)",
+    "subset": "Unofficial",
+    "version": "20260901-073208",
+    "author": "1988reload, Gefflon, Hiccup, nnssxx, rarenight, u53r123, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Decrypted)",
+   "seed": "nointro",
+   "date": "20260901-073208",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo 3DS/Digital/Updates and DLC/Decrypted/UnofficialDiscs",
+    "target": "Consoles/Nintendo/Nintendo 3DS/Digital/Updates and DLC/Decrypted/UnofficialDiscs/Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Decrypted) (20260901-073208).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Encrypted) (20260901-073208).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "136",
+    "name": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Encrypted)",
+    "description": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Encrypted)",
+    "subset": "Unofficial",
+    "version": "20260901-073208",
+    "author": "1988reload, Gefflon, Hiccup, nnssxx, rarenight, u53r123, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Encrypted)",
+   "seed": "nointro",
+   "date": "20260901-073208",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo 3DS/Digital/Updates and DLC/Encrypted/UnofficialDiscs",
+    "target": "Consoles/Nintendo/Nintendo 3DS/Digital/Updates and DLC/Encrypted/UnofficialDiscs/Unofficial - Nintendo - Nintendo 3DS (Digital) (Updates and DLC) (Encrypted) (20260901-073208).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD) (20261207-223713).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "52",
+    "name": "Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)",
+    "description": "Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)",
+    "subset": "Unofficial",
+    "version": "20261207-223713",
+    "author": "1988reload, Arctic Circle System, BigFred, bikerspade, C. V. Reynolds, Densetsu, einstein95, Gefflon, Hiccup, Larsenv, Money_114, norkmetnoil577, root, SonGoku, ToeKnee, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD)",
+   "seed": "nointro",
+   "date": "20261207-223713",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/Digital/Deprecated/WAD/UnofficialDiscs",
+    "target": "Consoles/Nintendo/Wii/Digital/Deprecated/WAD/UnofficialDiscs/Unofficial - Nintendo - Wii (Digital) (Deprecated) (WAD) (20261207-223713).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Nintendo - Wii (Digital) (Split DLC) (Deprecated) (WAD) (20190825-031431).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "129",
+    "name": "Unofficial - Nintendo - Wii (Digital) (Split DLC) (Deprecated) (WAD)",
+    "description": "Unofficial - Nintendo - Wii (Digital) (Split DLC) (Deprecated) (WAD)",
+    "subset": "Unofficial",
+    "version": "20190825-031431",
+    "author": "xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Nintendo - Wii (Digital) (Split DLC) (Deprecated) (WAD)",
+   "seed": "nointro",
+   "date": "20190825-031431",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/Digital/Split DLC/Deprecated/WAD/UnofficialDiscs",
+    "target": "Consoles/Nintendo/Wii/Digital/Split DLC/Deprecated/WAD/UnofficialDiscs/Unofficial - Nintendo - Wii (Digital) (Split DLC) (Deprecated) (WAD) (20190825-031431).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Nintendo - Wii U (Digital) (Deprecated) (20191222-002825).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "97",
+    "name": "Unofficial - Nintendo - Wii U (Digital) (Deprecated)",
+    "description": "Unofficial - Nintendo - Wii U (Digital) (Deprecated)",
+    "subset": "Unofficial",
+    "version": "20191222-002825",
+    "author": "xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Nintendo - Wii U (Digital) (Deprecated)",
+   "seed": "nointro",
+   "date": "20191222-002825",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii U/Digital/Deprecated/UnofficialDiscs",
+    "target": "Consoles/Nintendo/Wii U/Digital/Deprecated/UnofficialDiscs/Unofficial - Nintendo - Wii U (Digital) (Deprecated) (20191222-002825).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Obscure Gamers (20260811-103844).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "435",
+    "name": "Unofficial - Obscure Gamers",
+    "description": "Unofficial - Obscure Gamers",
+    "subset": "Unofficial",
+    "version": "20260811-103844",
+    "author": "Hiccup",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Obscure Gamers",
+   "seed": "nointro",
+   "date": "20260811-103844",
+   "version": null,
+   "expected": {
+    "path": "Other/Source Code/Obscure Gamers/UnofficialDiscs",
+    "target": "Other/Source Code/Obscure Gamers/UnofficialDiscs/Unofficial - Obscure Gamers (20260811-103844).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation 3 (BD-Video Extras) (20260829-213058).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "449",
+    "name": "Unofficial - Sony - PlayStation 3 (BD-Video Extras)",
+    "description": "Unofficial - Sony - PlayStation 3 (BD-Video Extras)",
+    "subset": "Unofficial",
+    "version": "20260829-213058",
+    "author": "Deterous",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation 3 (BD-Video Extras)",
+   "seed": "nointro",
+   "date": "20260829-213058",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 3/BD-Video Extras/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation 3/BD-Video Extras/UnofficialDiscs/Unofficial - Sony - PlayStation 3 (BD-Video Extras) (20260829-213058).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation 3 (PSN) (Decrypted) (20261107-104738).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "66",
+    "name": "Unofficial - Sony - PlayStation 3 (PSN) (Decrypted)",
+    "description": "Unofficial - Sony - PlayStation 3 (PSN) (Decrypted)",
+    "subset": "Unofficial",
+    "version": "20261107-104738",
+    "author": "Densetsu, root, SonGoku, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation 3 (PSN) (Decrypted)",
+   "seed": "nointro",
+   "date": "20261107-104738",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 3/PSN/Decrypted/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation 3/PSN/Decrypted/UnofficialDiscs/Unofficial - Sony - PlayStation 3 (PSN) (Decrypted) (20261107-104738).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation 4 (PSN) (20230925-001500).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "260",
+    "name": "Unofficial - Sony - PlayStation 4 (PSN)",
+    "description": "Unofficial - Sony - PlayStation 4 (PSN)",
+    "subset": "Unofficial",
+    "version": "20230925-001500",
+    "author": "Hiccup, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation 4 (PSN)",
+   "seed": "nointro",
+   "date": "20230925-001500",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 4/PSN/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation 4/PSN/UnofficialDiscs/Unofficial - Sony - PlayStation 4 (PSN) (20230925-001500).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation Portable (PSN) (Decrypted) (20261116-014820).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "63",
+    "name": "Unofficial - Sony - PlayStation Portable (PSN) (Decrypted)",
+    "description": "Unofficial - Sony - PlayStation Portable (PSN) (Decrypted)",
+    "subset": "Unofficial",
+    "version": "20261116-014820",
+    "author": "1988reload, buckwheat, C. V. Reynolds, Densetsu, einstein95, Gefflon, jimmsu, norkmetnoil577, rarenight, Rifu, root, SonGoku, Tauwasser, xNo, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation Portable (PSN) (Decrypted)",
+   "seed": "nointro",
+   "date": "20261116-014820",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/PSN/Decrypted/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation Portable/PSN/Decrypted/UnofficialDiscs/Unofficial - Sony - PlayStation Portable (PSN) (Decrypted) (20261116-014820).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation Portable (PSX2PSP) (20130318-035538).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "72",
+    "name": "Unofficial - Sony - PlayStation Portable (PSX2PSP)",
+    "description": "Unofficial - Sony - PlayStation Portable (PSX2PSP)",
+    "subset": "Unofficial",
+    "version": "20130318-035538",
+    "author": "Gefflon, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation Portable (PSX2PSP)",
+   "seed": "nointro",
+   "date": "20130318-035538",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/PSX2PSP/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation Portable/PSX2PSP/UnofficialDiscs/Unofficial - Sony - PlayStation Portable (PSX2PSP) (20130318-035538).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation Portable (UMD Music) (20231230-080356).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "70",
+    "name": "Unofficial - Sony - PlayStation Portable (UMD Music)",
+    "description": "Unofficial - Sony - PlayStation Portable (UMD Music)",
+    "subset": "Unofficial",
+    "version": "20231230-080356",
+    "author": "einstein95, Gefflon, Hiccup, jimmsu, norkmetnoil577, SonGoku, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation Portable (UMD Music)",
+   "seed": "nointro",
+   "date": "20231230-080356",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Sony/PlayStation Portable/UMD Music/UnofficialDiscs",
+    "target": "Other/Audio/Sony/PlayStation Portable/UMD Music/UnofficialDiscs/Unofficial - Sony - PlayStation Portable (UMD Music) (20231230-080356).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation Portable (UMD Video) (20261204-014800).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "71",
+    "name": "Unofficial - Sony - PlayStation Portable (UMD Video)",
+    "description": "Unofficial - Sony - PlayStation Portable (UMD Video)",
+    "subset": "Unofficial",
+    "version": "20261204-014800",
+    "author": "aci68, C. V. Reynolds, Densetsu, diego-rbb, einstein95, Gefflon, Hiccup, jimmsu, kaos, norkmetnoil577, Psychofox11, rarenight, RetroGamer, SonGoku, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "tos": "https://datomatic.no-intro.org/terms.html",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro do not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not part of the console scene, and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation Portable (UMD Video)",
+   "seed": "nointro",
+   "date": "20261204-014800",
+   "version": null,
+   "expected": {
+    "path": "Other/Video/Sony/PlayStation Portable/UMD Video/UnofficialDiscs",
+    "target": "Other/Video/Sony/PlayStation Portable/UMD Video/UnofficialDiscs/Unofficial - Sony - PlayStation Portable (UMD Video) (20261204-014800).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (NoNpDrm) (20220715-105412).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "85",
+    "name": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (NoNpDrm)",
+    "description": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (NoNpDrm)",
+    "subset": "Unofficial",
+    "version": "20220715-105412",
+    "author": "Densetsu, diego-rbb, Gefflon, Hiccup, SonGoku, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (NoNpDrm)",
+   "seed": "nointro",
+   "date": "20220715-105412",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Vita/PSN/Decrypted/NoNpDrm/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation Vita/PSN/Decrypted/NoNpDrm/UnofficialDiscs/Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (NoNpDrm) (20220715-105412).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (VPK) (20220715-105412).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "85",
+    "name": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (VPK)",
+    "description": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (VPK)",
+    "subset": "Unofficial",
+    "version": "20220715-105412",
+    "author": "Densetsu, diego-rbb, Gefflon, Hiccup, SonGoku, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (VPK)",
+   "seed": "nointro",
+   "date": "20220715-105412",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Vita/PSN/Decrypted/VPK/UnofficialDiscs",
+    "target": "Consoles/Sony/PlayStation Vita/PSN/Decrypted/VPK/UnofficialDiscs/Unofficial - Sony - PlayStation Vita (PSN) (Decrypted) (VPK) (20220715-105412).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Super Mario Maker Courses (WARC) (20240403-214022).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "436",
+    "name": "Unofficial - Super Mario Maker Courses (WARC)",
+    "description": "Unofficial - Super Mario Maker Courses (WARC)",
+    "subset": "Unofficial",
+    "version": "20240403-214022",
+    "author": "rarenight",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Super Mario Maker Courses (WARC)",
+   "seed": "nointro",
+   "date": "20240403-214022",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Wii U/Super Mario Maker Courses",
+    "target": "Consoles/Nintendo/Wii U/Super Mario Maker Courses/Unofficial - Super Mario Maker Courses (WARC) (20240403-214022).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game Documents (PDF) (20221123-054502).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "306",
+    "name": "Unofficial - Video Game Documents (PDF)",
+    "description": "Unofficial - Video Game Documents (PDF)",
+    "subset": "Unofficial",
+    "version": "20221123-054502",
+    "author": "proffrink",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game Documents (PDF)",
+   "seed": "nointro",
+   "date": "20221123-054502",
+   "version": null,
+   "expected": {
+    "path": "Other/Manuals/Video Game Documents/PDF/UnofficialDiscs",
+    "target": "Other/Manuals/Video Game Documents/PDF/UnofficialDiscs/Unofficial - Video Game Documents (PDF) (20221123-054502).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game Magazine Scans (CBZ) (20220824-051032).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "262",
+    "name": "Unofficial - Video Game Magazine Scans (CBZ)",
+    "description": "Unofficial - Video Game Magazine Scans (CBZ)",
+    "subset": "Unofficial",
+    "version": "20220824-051032",
+    "author": "Hiccup, proffrink, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game Magazine Scans (CBZ)",
+   "seed": "nointro",
+   "date": "20220824-051032",
+   "version": null,
+   "expected": {
+    "path": "Other/Manuals/Video Game Magazine Scans/CBZ",
+    "target": "Other/Manuals/Video Game Magazine Scans/CBZ/Unofficial - Video Game Magazine Scans (CBZ) (20220824-051032).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game Magazine Scans (PDF) (20220824-051032).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "262",
+    "name": "Unofficial - Video Game Magazine Scans (PDF)",
+    "description": "Unofficial - Video Game Magazine Scans (PDF)",
+    "subset": "Unofficial",
+    "version": "20220824-051032",
+    "author": "Hiccup, proffrink, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game Magazine Scans (PDF)",
+   "seed": "nointro",
+   "date": "20220824-051032",
+   "version": null,
+   "expected": {
+    "path": "Other/Manuals/Video Game Magazine Scans/PDF",
+    "target": "Other/Manuals/Video Game Magazine Scans/PDF/Unofficial - Video Game Magazine Scans (PDF) (20220824-051032).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game Magazine Scans (RAW) (20220824-051032).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "262",
+    "name": "Unofficial - Video Game Magazine Scans (RAW)",
+    "description": "Unofficial - Video Game Magazine Scans (RAW)",
+    "subset": "Unofficial",
+    "version": "20220824-051032",
+    "author": "Hiccup, proffrink, UnlockerPT, xuom2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game Magazine Scans (RAW)",
+   "seed": "nointro",
+   "date": "20220824-051032",
+   "version": null,
+   "expected": {
+    "path": "Other/Manuals/Video Game Magazine Scans/RAW",
+    "target": "Other/Manuals/Video Game Magazine Scans/RAW/Unofficial - Video Game Magazine Scans (RAW) (20220824-051032).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game Manual Scans (JPEG) (20221116-105355).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "302",
+    "name": "Unofficial - Video Game Manual Scans (JPEG)",
+    "description": "Unofficial - Video Game Manual Scans (JPEG)",
+    "subset": "Unofficial",
+    "version": "20221116-105355",
+    "author": "FakeShemp",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game Manual Scans (JPEG)",
+   "seed": "nointro",
+   "date": "20221116-105355",
+   "version": null,
+   "expected": {
+    "path": "Other/Manuals/Video Game Manual Scans/JPEG/UnofficialDiscs",
+    "target": "Other/Manuals/Video Game Manual Scans/JPEG/UnofficialDiscs/Unofficial - Video Game Manual Scans (JPEG) (20221116-105355).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game OSTs (Digital) (RAW) (20241002-175806).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "357",
+    "name": "Unofficial - Video Game OSTs (Digital) (RAW)",
+    "description": "Unofficial - Video Game OSTs (Digital) (RAW)",
+    "subset": "Unofficial",
+    "version": "20241002-175806",
+    "author": "NovaAurora, SonGoku, www2",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game OSTs (Digital) (RAW)",
+   "seed": "nointro",
+   "date": "20241002-175806",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Video Game OSTs/Digital/RAW/UnofficialDiscs",
+    "target": "Other/Audio/Video Game OSTs/Digital/RAW/UnofficialDiscs/Unofficial - Video Game OSTs (Digital) (RAW) (20241002-175806).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game OSTs (Hardware Recordings) (20260901-080656).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "420",
+    "name": "Unofficial - Video Game OSTs (Hardware Recordings)",
+    "description": "Unofficial - Video Game OSTs (Hardware Recordings)",
+    "subset": "Unofficial",
+    "version": "20260901-080656",
+    "author": "1988reload, Intothisworld, number, rarenight, UnlockerPT",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "trademarks": "Product names used in this file are registered trademarks of their respective owners, with which No-Intro is in no way associated or affiliated. These trademarks of other manufacturers are used solely to identify said products.",
+    "piracy": "Piracy harms consumers as well as legitimate developers, publishers and retailers. No-Intro does not help or encourage users to download or otherwise obtain any of the listed dumps. No-Intro is not in the Console Scene and is not involved in any P2P sharing.",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game OSTs (Hardware Recordings)",
+   "seed": "nointro",
+   "date": "20260901-080656",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Video Game OSTs/Hardware Recordings/UnofficialDiscs",
+    "target": "Other/Audio/Video Game OSTs/Hardware Recordings/UnofficialDiscs/Unofficial - Video Game OSTs (Hardware Recordings) (20260901-080656).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game OSTs (Playbutton) (20221103-212144).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "355",
+    "name": "Unofficial - Video Game OSTs (Playbutton)",
+    "description": "Unofficial - Video Game OSTs (Playbutton)",
+    "subset": "Unofficial",
+    "version": "20221103-212144",
+    "author": "NovaAurora",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game OSTs (Playbutton)",
+   "seed": "nointro",
+   "date": "20221103-212144",
+   "version": null,
+   "expected": {
+    "path": "Other/Audio/Video Game OSTs/Playbutton/UnofficialDiscs",
+    "target": "Other/Audio/Video Game OSTs/Playbutton/UnofficialDiscs/Unofficial - Video Game OSTs (Playbutton) (20221103-212144).dat"
+   }
+  },
+  {
+   "file": "Unofficial - Video Game Scans (RAW) (20230712-063322).dat",
+   "kind": "file",
+   "class": "NoIntroDat",
+   "header": {
+    "id": "304",
+    "name": "Unofficial - Video Game Scans (RAW)",
+    "description": "Unofficial - Video Game Scans (RAW)",
+    "subset": "Unofficial",
+    "version": "20230712-063322",
+    "author": "FakeShemp",
+    "homepage": "No-Intro",
+    "url": "https://www.no-intro.org",
+    "clrmamepro": {
+     "@forcenodump": "required"
+    }
+   },
+   "name": "Unofficial - Video Game Scans (RAW)",
+   "seed": "nointro",
+   "date": "20230712-063322",
+   "version": null,
+   "expected": {
+    "path": "Other/Manuals/Video Game Scans/RAW/UnofficialDiscs",
+    "target": "Other/Manuals/Video Game Scans/RAW/UnofficialDiscs/Unofficial - Video Game Scans (RAW) (20230712-063322).dat"
+   }
+  }
+ ]
+}
