@@ -1,0 +1,266 @@
+<html class="no-js" lang="en"><head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>DAT-o-MATIC</title>
+        <meta name="description" content="">
+        <meta name="author" content="">
+        <meta name="keywords" content="">
+        <meta name="robots" content="index,follow">
+        <link rel="icon" href="/favicon.ico">
+        <link rel="apple-touch-icon" href="/favicon apple.png">
+        <link rel="stylesheet" href="css/20261101_datomatic.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="cleartype" content="on">
+        <script type="text/javascript">
+            function setTitle( text ) {
+                document.title = text;
+            }
+        </script>
+    </head>
+                
+        <body>
+                                                        <div class="center">
+                                                                                                                                                                    <div class="linkbar">
+                    <div class="linkbar-links">
+                        <a target="_blank" href="https://www.no-intro.org">Home</a> |
+                        <a target="_blank" href="https://forum.no-intro.org/index.php">Forums</a> |
+                        <a target="_blank" href="https://wiki.no-intro.org/index.php">Wiki</a> |
+                        <a href="mailto:shippa6@hotmail.com">email</a>
+                    </div>
+                                            <div class="linkbar-links">
+                            <form action="index.php" method="post">
+                                                                    <input type="text" name="username" value="" size="10">
+                                    <input type="password" name="password" value="" size="10">
+                                    <input type="submit" class="submit" name="login" value="Staff login">
+                                                            </form>
+                        </div>
+                                    </div>
+                                                    <form class="search-bar" action="index.php?page=search&amp;op=all" method="post">
+                        <input type="hidden" name="csrf_token" value="a040e91351adb2510d8e2ee74543fb7a943806a89d3c13a18a343f9a081e803c">
+                        <input type="text" name="search_all" value="" maxlength="100" class="text" placeholder="Title, serial or hash (&quot;quotes&quot; = whole words)">
+                        <input type="submit" class="submit" name="search_all_submit" value="Search">
+                    </form>
+                                <header id="site-header">
+                                        <h1 id="site-banner" align="center">
+                        <!-- default -->
+                        <a href="index.php">
+                            <img src="css/banner v2.5.svg" title="DAT-o-MATIC">
+                        </a>
+                    </h1>
+                    <nav id="site-nav">
+                        <ul>
+                                                        
+                                <li class="nav1-item">
+
+                                                                            <a href="?page=news&amp;s=64">
+                                                                                                                                                                                    News                                                                                                                                                </a>
+                                </li>
+                            
+                                <li class="nav1-item">
+
+                                                                            <a href="?page=search&amp;s=64">
+                                                                                                                                                                                                                        Search                                                                                                            </a>
+                                </li>
+                            
+                                <li class="nav1-item">
+
+                                                                            <a class="nav-selected" href="?page=download&amp;s=64">
+                                                                                                                                                                                                                                                            Download                                                                        </a>
+                                </li>
+                            
+                                <li class="nav1-item">
+
+                                                                            <a href="?page=ticket_show&amp;s=64">
+                                                                                                                                                                                                                                                                                                Tickets                                    </a>
+                                </li>
+                                                    </ul>
+                    </nav>
+                                                                                        <div class="subtitle-area">
+                                                            <a href="?page=download&amp;s=64&amp;op=select">Select</a>
+                                                             | 
+                                                            <a href="?page=download&amp;s=64&amp;op=dat">Standard DAT</a>
+                                                             | 
+                                                            <a href="?page=download&amp;s=64&amp;op=pc_list">P/C List</a>
+                                                             | 
+                                                            <a href="?page=download&amp;s=64&amp;op=pc_dat">P/C XML</a>
+                                                             | 
+                                                            <a href="?page=download&amp;s=64&amp;op=scene">Scene</a>
+                                                             | 
+                                                            Daily
+                                                             | 
+                                                            <a href="?page=download&amp;s=64&amp;op=db">DB</a>
+                                                             | 
+                                                            <a href="?page=download&amp;s=64&amp;op=dumplog">Dumplog</a>
+                                                    </div>
+                    
+                </header>
+                <section id="content-wrap">
+                    <aside class="sidebar">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        </aside>
+                    <article id="content" class="page-content">
+                                                                                                                                                                            <form action="index.php?page=download&amp;op=daily&amp;s=64" name="daily" method="post">
+        <input type="hidden" name="csrf_token" value="a040e91351adb2510d8e2ee74543fb7a943806a89d3c13a18a343f9a081e803c">
+        <b>Type</b>:
+                    <input type="radio" name="dat_type" value="dat" checked="checked" onchange="window.document.forms['daily'].submit();"> DAT
+                            <input type="radio" name="dat_type" value="pc" onchange="window.document.forms['daily'].submit();"> P/C
+                            <input type="radio" name="dat_type" value="db" onchange="window.document.forms['daily'].submit();"> DB
+                <br><br>
+        <table>
+            <tbody><tr>
+                <td width="50px">
+                                            <b>Set</b>:
+                                    </td>
+                <td width="70px">
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                </td>
+                <td>
+                    <i>No-Intro</i>
+                </td>
+                <td>
+                                                                        <input type="checkbox" name="set[1]" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> No-Intro
+                                                                                                <input type="checkbox" name="set[2]" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> Source Code
+                                                                                                <input type="checkbox" name="set[3]" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> Unofficial
+                                                                                                                                                    </td>
+            </tr>
+            <tr>
+                <td>
+                </td>
+                <td>
+                    <i>Other</i>
+                </td>
+                <td>
+                                                                                                                                                                                                            <input type="checkbox" name="set[4]" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> Non-Redump
+                                                                                                <input type="checkbox" name="set[5]" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> Non-Game
+                                                                                        <input type="checkbox" name="set_redump_custom" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> Redump Custom
+                                    </td>
+            </tr>
+        </tbody></table>
+                    <br><br>
+                        <b>Include</b>:
+            <input type="checkbox" name="include_standard" value="Ok" checked="checked" onchange="window.document.forms['daily'].submit();"> Standard&nbsp;
+                                        <input type="checkbox" name="include_numbered" value="Ok" onchange="window.document.forms['daily'].submit();"> Numbered archives&nbsp;
+                <input type="checkbox" name="include_aftermarket" value="Ok" onchange="window.document.forms['daily'].submit();"> Aftermarket&nbsp;
+                                                                <br><br><hr><br>
+                                        <input type="submit" name="download_request" value="Request">
+                        </form>
+        
+                        <br><br>
+            Generating the file can take some time. Thanks for your patience!
+        
+                                                                                </article>
+                    <aside class="sidebar">
+                                                                                                            <div class="widget">
+                                    <h1>announcements</h1>
+                                                                                                                                                            <div>
+                                                                                                                                                <b class="shout-staff">xuom2</b> » 2026-12-05
+                                            </div>
+                                                                                        <p class="wrap-anywhere">
+                                                                                                we need NSWD datters :)
+                                                                                            </p>
+                                                                                                                                                                                    </div>
+                                                                                                                                                                <div class="widget">
+                                    <h1>getting started</h1>
+                                    <p>
+                                        For information on how to use and contribute to the database, visit: <a href="https://wiki.no-intro.org/index.php?title=Main_Page" target="_blank">No-Intro Wiki</a>
+                                    </p>
+                                </div>
+                                                                                                                                                                <div class="widget">
+                                    <h1><del>piracy</del></h1>
+                                    <p>
+                                        <b>You won't find ROMs and ISOs here</b>.
+                                        <br>Piracy harms consumers as well as legitimate developers, publishers and retailers.
+                                        <br><b>Don't download ROMs and ISOs</b>.
+                                        <br>We do NOT help or encourage users to download or otherwise obtain any of the listed dumps.
+                                        <br><b>We don't upload ROMs and ISOs anywhere</b>.
+                                        <br>We are not part of the console scene, and we are not involved in any P2P sharing.
+                                    </p>
+                                </div>
+                                                                                                                                                                <div class="widget">
+                                    <h1>Shoutbox</h1>
+                                                                                                                                                <div align="center">
+                                        <form action="" method="post">
+                                            <textarea name="shout_message" cols="22" class="text" maxlength="255" placeholder="Message"></textarea>
+                                            <br><input name="shout_nickname" value="" placeholder="Nickname" type="text" size="20" class="text" maxlength="20">
+                                                                                            <br>1 x 6 = <input name="shout_captcha" value="" type="text" size="5" class="text" maxlength="5">
+                                                                                        <br>
+                                            <input type="submit" name="submit_shout_guest" class="submit" value="Submit">
+                                        </form>
+                                    </div>
+                                                                                                                                            </div>
+                                                                                                                                                                <div class="widget">
+                                    <h1>Latest tickets</h1>
+                                                                            <p class="wrap-anywhere">
+                                            2026-12-08 20:53:41 (SMD)<br>
+                                            <a href="?page=ticket_show&amp;header_id=4901&amp;s=32">
+                                                DecapAttack / Magical Hat – Parent/Cl...                                            </a>
+                                            <br>
+                                            I think there is no exact definition of what makes a game...
+                                        </p>
+                                                                            <p class="wrap-anywhere">
+                                            2026-12-08 08:03:50 (SMD)<br>
+                                            <a href="?page=ticket_show&amp;header_id=4901&amp;s=32">
+                                                DecapAttack / Magical Hat – Parent/Cl...                                            </a>
+                                            <br>
+                                            Hi,
+
+I’d like to discuss the Parent/Clone relationship ...
+                                        </p>
+                                                                            <p class="wrap-anywhere">
+                                            2026-11-30 00:16:27 (X360_DLC)<br>
+                                            <a href="?page=ticket_show&amp;header_id=4896&amp;s=57">
+                                                Badly dumped                                            </a>
+                                            <br>
+                                            Needs to be redumped, one file is damaged .
+
+DLC [ok, D...
+                                        </p>
+                                                                            <p class="wrap-anywhere">
+                                            2026-11-16 12:36:21 (GB)<br>
+                                            <a href="?page=ticket_show&amp;header_id=4539&amp;s=46">
+                                                This is a clone of  Bugs Bunny Crazy ...                                            </a>
+                                            <br>
+                                            There is no convention when I am correct. In this case "B...
+                                        </p>
+                                                                            <p class="wrap-anywhere">
+                                            2026-11-03 09:32:14 (NPDP)<br>
+                                            <a href="?page=ticket_show&amp;header_id=4881&amp;s=261">
+                                                (Untitled)                                            </a>
+                                            <br>
+                                            I noticed that this game and Wario World for the LodgeNet...
+                                        </p>
+                                                                        <p align="center">
+                                        <a href="index.php?page=ticket_show&amp;s=-99" target="_blank">View all</a>
+                                    </p>
+                                    <p align="center">
+                                        <a href="index.php?page=ticket_log&amp;s=64" target="_blank">Log</a>
+                                    </p>
+                                </div>
+                                                                                                                        </aside>
+                </section>
+                                <footer id="site-foot">
+                    <section>
+                                                    <ul>
+                                <li>
+                                    This is a purely informational website. Product names and images used on this website are trademarks of their respective owners, with whom we are in no way associated or affiliated. These trademarks are used only to identify the products.
+                                </li>
+                            </ul>
+                            <ul>
+                                <li>
+                                                                            2026-12-11 13:39:46 (America/Los_Angeles),
+                                                                        <a href="index.php?page=crawlers">LOG</a>
+                                                                                                                                                                                                                                                                </li>
+                                <li>
+                                    <a href="https://datomatic.no-intro.org/terms.html" target="_blank">Terms and Conditions</a> - <a href="https://datomatic.no-intro.org/terms.html#privacy" target="_blank">Privacy policy</a>.
+                                </li>
+                            </ul>
+                                            </section>
+                </footer>
+            </div>
+            
+
+</body></html>
