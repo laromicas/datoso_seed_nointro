@@ -17,10 +17,10 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-      - name: Install (dependency floors resolve from PyPI)
+      - name: Install (datoso packages from master until 2.0.0b3 is on PyPI)
         run: |
           python -m pip install uv
-          uv pip install --system -e . ruff pytest
+          uv pip install --system "datoso @ git+https://github.com/laromicas/datoso@master" -e . ruff pytest
       - name: Lint (pyflakes + syntax errors only; style is checked with the workspace config)
         run: ruff check --isolated --select E4,E7,E9,F .
       - name: Import every module

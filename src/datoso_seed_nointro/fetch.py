@@ -1,8 +1,6 @@
 """Fetch and download DAT files."""
 import contextlib
 import logging
-import random
-import re
 import shutil
 import sys
 import time
@@ -23,10 +21,22 @@ from selenium.common.exceptions import WebDriverException
 from selenium.webdriver import FirefoxOptions
 from selenium.webdriver.common.by import By
 from selenium.webdriver.firefox.service import Service
-from selenium.webdriver.remote.webelement import WebElement
 
 from datoso_seed_nointro import __prefix__
 from datoso_seed_nointro.common import get_categories
+from datoso_seed_nointro.datomatic import (  # noqa: F401 - the tests use them from here
+    accept_terms,
+    button_label,
+    click_once,
+    click_visible,
+    downloads_disabled,
+    find_download_button,
+    find_visible,
+    pick_download_button,
+    pick_visible,
+    sleep_time,
+    tick_category,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -151,11 +161,6 @@ def execute_with_retry(method: Callable, max_attempts: int) -> None:
     return None
 
 
-def sleep_time() -> None:
-    """Sleeps for a random time."""
-    time.sleep(random.random() * 3 + 4)  # noqa: S311
-
-
 def is_download_finished(folder_helper: Folders) -> bool:
     """Check if the download is finished."""
     firefox_temp_file = sorted(Path(folder_helper.download).glob('*.part'))
@@ -177,130 +182,6 @@ def delete_temp_files_if_exists(folder_helper: Folders) -> None:
         file.unlink()
     for file in downloaded_files:
         file.unlink()
-
-
-def downloads_disabled(driver: webdriver.Firefox) -> bool:
-    """Check if the downloads in Datomatic are disabled."""
-    words = ['temporary suspended', 'temporary disabled', 'services may be down', 'temporarily throttled']
-    return any(word in driver.page_source for word in words)
-
-def accept_terms(driver: webdriver.Firefox, steps: FetchSteps | None = None) -> None:
-    """Accept the Terms and Conditions page if shown."""
-    found = driver.find_elements(By.CSS_SELECTOR, "form input[type='submit'][name='terms_accept']")
-    if any(not hidden_reason(driver, element) for element in found):
-        if steps:
-            steps.label('Accepting Terms and Conditions')
-        else:
-            logger.info('Accepting Terms and Conditions')
-        click_once(pick_visible(found, lambda element: hidden_reason(driver, element), 'I accept'))
-        sleep_time()
-
-
-DOWNLOAD_NAME = 'download_file'
-BUTTONS = "input[type='submit'], input[type='button'], button"
-
-
-def button_label(element: WebElement) -> str:
-    """Button label as lowercase letters only ('Download!!' -> 'download')."""
-    label = element.get_attribute('value') if element.tag_name == 'input' else element.get_attribute('textContent')
-    return re.sub(r'[^a-z]', '', (label or '').lower())
-
-
-# Returns why a button is hidden, or '' if visible. Hidden buttons may be bot traps.
-HIDDEN_REASON_JS = """
-const el = arguments[0];
-if (el.disabled) return 'disabled';
-if (el.type === 'hidden') return 'type=hidden';
-if (el.closest('[hidden], [aria-hidden="true"], [inert]')) return 'hidden/aria-hidden/inert';
-const style = getComputedStyle(el);
-if (style.visibility !== 'visible') return 'visibility:' + style.visibility;
-if (style.pointerEvents === 'none') return 'pointer-events:none';
-let opacity = 1;
-for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
-  const s = getComputedStyle(node);
-  if (s.display === 'none') return 'display:none';
-  if (s.clipPath && s.clipPath !== 'none') return 'clip-path';
-  if (s.clip && s.clip !== 'auto') return 'clip';
-  opacity *= parseFloat(s.opacity);
-}
-if (opacity < 0.5) return 'opacity ' + opacity.toFixed(2);
-el.scrollIntoView({block: 'center', inline: 'center'});
-const r = el.getBoundingClientRect();
-if (r.width < 8 || r.height < 8) return 'too small ' + Math.round(r.width) + 'x' + Math.round(r.height);
-if (r.right <= 0 || r.bottom <= 0 || r.left >= innerWidth || r.top >= innerHeight) return 'off-screen';
-const top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
-if (!top || !(top === el || el.contains(top))) return 'covered by another element';
-return '';
-"""
-
-
-def is_download_candidate(button: WebElement) -> bool:
-    """Whether the button looks like the Download button."""
-    return button.get_attribute('name') == DOWNLOAD_NAME or button_label(button).startswith('download')
-
-
-def pick_download_button(
-    buttons: list[WebElement], daily_form_buttons: list[WebElement], reason: Callable[[WebElement], str],
-) -> WebElement:
-    """Return the only visible Download button; raise if there is none or more than one."""
-    candidates = [button for button in buttons if is_download_candidate(button)]
-    usable, hidden = [], []
-    for button in candidates:
-        why = reason(button)
-        (hidden if why else usable).append((button, why))
-    if hidden:
-        logger.debug('Ignoring %i hidden download-like button(s): %s', len(hidden), [why for _, why in hidden])
-    if len(usable) == 1:
-        return usable[0][0]
-    if len(usable) > 1:
-        msg = f'{len(usable)} visible download-like buttons, refusing to guess: {[button_label(b) for b, _ in usable]}'
-        raise LookupError(msg)
-    if not candidates:
-        others = [b for b in daily_form_buttons if button_label(b) != 'request' and not reason(b)]
-        if len(others) == 1:
-            return others[0]
-    msg = f'Download button not found (buttons: {[button_label(button) for button in buttons]})'
-    raise LookupError(msg)
-
-
-def hidden_reason(driver: webdriver.Firefox, element: WebElement) -> str:
-    """Why the element is hidden from a person, or '' if visible."""
-    return driver.execute_script(HIDDEN_REASON_JS, element)
-
-
-def pick_visible(elements: list[WebElement], reason: Callable[[WebElement], str], what: str) -> WebElement:
-    """Return the only visible element; raise if there is none or more than one."""
-    reasons = [reason(element) for element in elements]
-    hidden = [why for why in reasons if why]
-    visible = [element for element, why in zip(elements, reasons, strict=True) if not why]
-    if hidden:
-        logger.debug('Ignoring %i hidden %s: %s', len(hidden), what, hidden)
-    if len(visible) != 1:
-        msg = f'Expected one visible {what}, found {len(visible)}'
-        raise LookupError(msg)
-    return visible[0]
-
-
-def find_visible(driver: webdriver.Firefox, by: str, selector: str, what: str) -> WebElement:
-    """Find the only visible element matching the selector."""
-    return pick_visible(driver.find_elements(by, selector), lambda element: hidden_reason(driver, element), what)
-
-
-def find_download_button(driver: webdriver.Firefox) -> WebElement:
-    """Find the Download button shown after 'Request'."""
-    driver.implicitly_wait(0)
-    try:
-        buttons = driver.find_elements(By.CSS_SELECTOR, BUTTONS)
-        daily_form = ', '.join(f"form[name='daily'] {button}" for button in BUTTONS.split(', '))
-        in_form = driver.find_elements(By.CSS_SELECTOR, daily_form)
-        return pick_download_button(buttons, in_form, lambda button: hidden_reason(driver, button))
-    finally:
-        driver.implicitly_wait(10)
-
-
-def click_once(element: WebElement) -> None:
-    """Click once, natively (no script click)."""
-    element.click()
 
 
 def get_geckodriver_path() -> str:
@@ -359,19 +240,6 @@ def download_daily(folder_helper: Folders, steps: FetchSteps) -> None:
     finally:
         with contextlib.suppress(WebDriverException):  # a dead browser must not hide the real error
             driver.quit()
-
-
-def tick_category(driver: webdriver.Firefox, category: str, link: str) -> None:
-    """Tick the category's checkbox on the Daily page."""
-    checkbox = find_visible(driver, By.CSS_SELECTOR, f"input[name='{link}']", f'{category} checkbox')
-    if not checkbox.is_selected():
-        click_once(checkbox)
-        sleep_time()
-
-
-def click_visible(driver: webdriver.Firefox, by: str, selector: str, what: str) -> None:
-    """Click the only visible element matching the selector."""
-    click_once(find_visible(driver, by, selector, what))
 
 
 def request_daily(driver: webdriver.Firefox, folder_helper: Folders, steps: FetchSteps, page: PageSteps) -> None:

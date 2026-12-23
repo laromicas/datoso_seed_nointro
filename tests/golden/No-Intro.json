@@ -6533,8 +6533,8 @@
    "date": "20260615-163558",
    "version": null,
    "expected": {
-    "path": "Consoles/VM Labs/NUON/Digital",
-    "target": "Consoles/VM Labs/NUON/Digital/VM Labs - NUON (Digital) (20260615-163558).dat"
+    "path": "Consoles/VM Labs/Nuon/Digital",
+    "target": "Consoles/VM Labs/Nuon/Digital/VM Labs - NUON (Digital) (20260615-163558).dat"
    }
   },
   {
