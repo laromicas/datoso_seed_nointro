@@ -986,8 +986,8 @@
    "date": "20250226-121737",
    "version": null,
    "expected": {
-    "path": "Consoles/VM Labs/NUON/ExtraDiscs",
-    "target": "Consoles/VM Labs/NUON/ExtraDiscs/Non-Redump - VM Labs - NUON (20250226-121737).dat"
+    "path": "Consoles/VM Labs/Nuon/ExtraDiscs",
+    "target": "Consoles/VM Labs/Nuon/ExtraDiscs/Non-Redump - VM Labs - NUON (20250226-121737).dat"
    }
   },
   {

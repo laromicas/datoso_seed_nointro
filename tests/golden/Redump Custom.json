@@ -48,8 +48,8 @@
    "date": "2024-05-01 05-24-00",
    "version": null,
    "expected": {
-    "path": "Other/Audio/Audio CD/Audio CD/Spillover Tracks",
-    "target": "Other/Audio/Audio CD/Audio CD/Spillover Tracks/Audio CD - Spillover Tracks - Datfile (103) (2024-05-01 05-24-00).dat"
+    "path": "Other/Audio/Audio CD/Spillover Tracks",
+    "target": "Other/Audio/Audio CD/Spillover Tracks/Audio CD - Spillover Tracks - Datfile (103) (2024-05-01 05-24-00).dat"
    }
   },
   {
