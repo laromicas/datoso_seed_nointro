@@ -5,8 +5,3 @@ __author__ = 'Lacides Miranda'
 __description__ = ('No-Intro is a collection of DATs aimed for '
     'video game preservation especialized in cartridge-based and digital systems.')
 __prefix__ = 'nointro'
-__requirements__ = {
-    'executables': [
-        'geckodriver',
-    ],
-}

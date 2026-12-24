@@ -1,4 +1,4 @@
-"""The 2.0 definition of the seed (datoso 2 uses it from phase 8 of the overhaul; until then the 1.x modules)."""
+"""The definition of the seed."""
 from datoso.seed import (
     DatInfo,
     FetchContext,
@@ -91,6 +91,7 @@ SEED = SeedDefinition(
         {'name': 'Audio CD - Spillover Tracks', 'priority': 70, 'source': 'Redump Custom',
          'key': 'name', 'value': 'Audio CD - Spillover Tracks'},
     ),
+    programs=('geckodriver',),
     options=(
         SeedOption('--headless/--visible', '-hl/-vi', kind=bool, config='headless',
                    help='Run with browser headless (default) or visible'),
