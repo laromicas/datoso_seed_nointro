@@ -1,6 +1,9 @@
 """Tests for picking Datomatic's Download button."""
+from types import SimpleNamespace
+
 import pytest
 
+from datoso_seed_nointro import datomatic
 from datoso_seed_nointro.datomatic import button_label, pick_download_button, pick_visible
 
 
@@ -76,3 +79,13 @@ def test_pick_visible_skips_hidden_copies():
 def test_pick_visible_needs_exactly_one(elements):
     with pytest.raises(LookupError, match='Expected one visible Daily link'):
         pick_visible(elements, reason, 'Daily link')
+
+
+def test_the_size_of_the_pack_is_shown_in_bytes(tmp_path, monkeypatch):
+    seen = []
+    (tmp_path / 'pack.zip.part').write_bytes(b'12345')
+    (tmp_path / 'pack.zip').touch()
+    ctx = SimpleNamespace(work=tmp_path, progress=lambda *args, **options: seen.append((*args, options)))
+    monkeypatch.setattr(datomatic.time, 'sleep', lambda _seconds: (tmp_path / 'pack.zip.part').unlink())
+    assert datomatic.wait_for_zip(ctx) == tmp_path / 'pack.zip'
+    assert seen == [('Downloading the pack', 5, {'size': True})]
