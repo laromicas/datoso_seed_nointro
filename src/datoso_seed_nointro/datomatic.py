@@ -48,7 +48,7 @@ def accept_terms(driver: webdriver.Firefox, steps: object = None) -> None:
         if steps:
             steps.label('Accepting Terms and Conditions')
         else:
-            logger.info('Accepting Terms and Conditions')
+            logger.debug('Accepting Terms and Conditions')
         click_once(pick_visible(found, lambda element: hidden_reason(driver, element), 'I accept'))
         sleep_time()
 
@@ -263,7 +263,7 @@ def wait_for_zip(ctx: FetchContext) -> Path:
         now = sum(part.stat().st_size for part in parts if part.exists())
         if now != size:
             size, since = now, time.monotonic()
-            ctx.progress('Downloading the pack', max(size, 0))
+            ctx.progress('Downloading the pack', max(size, 0), size=True)
         elif time.monotonic() - since > STALLED:
             msg = f'The download of the pack did not advance for {STALLED // 60} minutes'
             raise SeedFetchError(msg)
